@@ -56,3 +56,55 @@ in the topic's "All labs" list — batch A launched by list position, which
 is why the launched instance is the blind-external-DTD lab and not the
 image-upload lab (progress-file Lab 5 = All-labs position 8, not launched
 in batch A).
+
+## Batch B2 — solver script prepared 29 Nov 2026 ~05:07 PKT
+
+Solver: `~/workspace/scripts/ps-b2-xxe7.py` — run once the coordinator
+supplies a fresh instance URL + exploit-server URL:
+
+```
+python3 ps-b2-xxe7.py <instance-url> <exploit-server-url>
+```
+
+What it does (all against the fresh instance only — the stored 27 Nov
+hostname `f92539deced2` is never submitted; it is only kept as a
+stale-value warning constant):
+1. Health-checks GET / (expects 200, "Not solved").
+2. Stores the malicious DTD at `/dtd` on the lab's own exploit server
+   via the store form (`formAction=STORE`, head `Content-Type: text/xml`;
+   path-field discovery + `urlIsHttps=on` reuse the proven
+   `ps-cache-poisoning.store_file` shape). DTD reads
+   `file:///etc/hostname` and makes the parser request
+   `https://<exploit-server>/?x=<hostname>` — exfil to the exploit
+   server itself, NOT Burp Collaborator. Verifies the DTD is served back
+   at GET /dtd before triggering.
+3. Triggers `POST /product/stock` (`Content-Type: application/xml`) with
+   a DOCTYPE referencing the hosted DTD (expected reply "XML parsing
+   error"; the lab does not auto-solve).
+4. Polls the exploit-server access log (up to 180 s, re-triggering the
+   stock check every other poll) for `GET /?x=<hostname>`.
+5. Submits the freshly exfiltrated hostname via
+   `POST /submitSolution` (`answer=<hostname>`), requires
+   `{"correct":true}` AND the "Congratulations, you solved the lab!"
+   banner on GET / before printing SOLVED; otherwise NOT-SOLVED with
+   exit code 1.
+
+Guardrails: refuses non-`web-security-academy.net` instance hosts and
+non-`exploit-server.net` exploit hosts; reuses the existing
+`ps-csrf.py` ExploitServer form parser / log fetcher (no hard-coded
+form field names). Prepared with no live instance — NOT yet run against
+a fresh instance; first live run is the coordinator's follow-up with
+the two URLs.
+
+### Batch B2 — result 29 Nov 2026 ~05:15 PKT: SOLVED (banner verified twice)
+
+Fresh instance `0a41005e04ec7a8480f53a0600460020` (launched 05:10–05:14 PKT),
+exploit server `exploit-0af400c204887a8e80e33998018b0007`. Script run:
+DTD stored at `/dtd` on the exploit server (store-form discovery worked
+live — fields `urlIsHttps`, `responseFile`, `responseHead`, `responseBody`),
+verified served back at GET /dtd; stock-check XXE returned "XML parsing
+error" as expected; exploit-server access log exfiltrated the fresh
+hostname `4fb19b7e84ab`; POST /submitSolution → `{"correct":true}` and the
+"Congratulations, you solved the lab" banner was present. Banner
+re-verified by an independent GET / at ~05:31 PKT. The stored 27 Nov
+hostname `f92539deced2` was never submitted.
