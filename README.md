@@ -4,7 +4,7 @@
 
 I am a cyber security learner building practical, hands-on skills — and documenting every lab in public. My focus is the **VAPT / SOC Analyst / Blue Team** path: web application security, networking, Linux, and defensive security.
 
-> **Progress at a glance (29 Nov 2026):** PortSwigger Web Security Academy **234 / 274** labs solved · TryHackMe **42 rooms** completed · Hack The Box Academy **Level 14** · OverTheWire Bandit **28 / 34** levels · Cisco + IBM certified.
+> **Progress at a glance (2 Dec 2026):** PortSwigger Web Security Academy **239 / 274** labs solved · SOCSimulator **3 / 5** free labs solved (+100 XP) · TryHackMe **42 rooms** completed · Hack The Box Academy **Level 14** · OverTheWire Bandit **28 / 34** levels · Cisco + IBM certified.
 
 ## About
 
@@ -17,7 +17,7 @@ I am a cyber security learner building practical, hands-on skills — and docume
 - **Web Application Security:** SQL Injection, Cross-Site Scripting (XSS), Authentication flaws, Path Traversal, Business Logic flaws, OS Command Injection concepts
 - **Networking:** Networking Basics, TCP/IP, DNS, HTTP, web requests, fuzzing
 - **Operating Systems:** Linux fundamentals, Bash scripting, Windows fundamentals
-- **Tools & Practice:** Burp Suite (Community), TryHackMe, Hack The Box Academy, PortSwigger Web Security Academy, Cisco Packet Tracer concepts
+- **Tools & Practice:** Burp Suite (Community), TryHackMe, Hack The Box Academy, PortSwigger Web Security Academy, SOCSimulator, Cisco Packet Tracer concepts
 - **Other:** Graphic design (Adobe Photoshop, Illustrator), MS Office, data entry, technical writing, content writing
 
 ## Certifications & Courses — Cisco Networking Academy
@@ -79,9 +79,19 @@ Write-up count = files present in [`labs/`](https://github.com/cybersafetywithar
 | Clickjacking | 5/5 — topic complete | 5 |
 | CORS | in progress | 0 |
 
-**Total: 234 / 274 labs solved.** Full running log: [`labs/portswigger-labs-progress.md`](labs/portswigger-labs-progress.md).
+**Total: 239 / 274 labs solved.** Full running log: [`labs/portswigger-labs-progress.md`](labs/portswigger-labs-progress.md).
 
-### PortSwigger Web Security Academy — 234 / 274 labs solved
+### SOCSimulator — 3 / 5 free labs solved (+100 XP)
+
+Real-machine SOC investigation labs (free tier), each solved end to end with a full write-up:
+
+- [Invoice Number Nine](labs/socsimulator-invoice-number-nine.md) — Easy, 7/7 tasks, +25 XP (2 Dec 2026): phishing investigation — lookalike domain, 5 mailboxes, reused password from an attacker IP
+- [Who Said Yes](labs/socsimulator-who-said-yes.md) — Easy, 8/8 tasks, +25 XP, "First blood" (2 Dec 2026): MFA fatigue attack — 14 denied pushes, rogue Android device, Tenant Admin Console
+- [Exposure Tuesday](labs/socsimulator-exposure-tuesday.md) — Intermediate, 8/8 tasks, 7/7 findings, +50 XP (2 Dec 2026): Courier MFT arbitrary file write — real finding 298731, firewall rule order, blast radius to the backup server
+
+Remaining free labs: Quiet Beacon and Midnight Upload (in progress).
+
+### PortSwigger Web Security Academy — 239 / 274 labs solved
 
 - **SQL Injection:** 15/18
 - **Cross-Site Scripting (XSS):** 29/30
@@ -124,7 +134,7 @@ Write-up count = files present in [`labs/`](https://github.com/cybersafetywithar
 - [DOM XSS using web messages](labs/portswigger-dom-based-lab-01-web-messages.md)
 - [DOM XSS using web messages and a JavaScript URL](labs/portswigger-dom-based-lab-02-web-messages-javascript-url.md)
 - [DOM XSS using web messages and JSON.parse](labs/portswigger-dom-based-lab-03-web-messages-json-parse.md)
-- [DOM-based open redirection](labs/portswigger-dom-based-lab-04-open-redirection.md) (not solved — exploit server has no Deliver button)
+- [DOM-based open redirection](labs/portswigger-dom-based-lab-04-open-redirection.md) (solved 2 Dec 2026 — "View exploit" click delivers the exploit)
 - [DOM-based cookie manipulation](labs/portswigger-dom-based-lab-05-cookie-manipulation.md)
 - [Exploiting DOM clobbering to enable XSS](labs/portswigger-dom-based-lab-06-dom-clobbering.md) (not solved — no exploit server link; comments posted)
 - [Clobbering DOM attributes to bypass HTML filters](labs/portswigger-dom-based-lab-07-clobbering-attributes-bypass-filters.md)
