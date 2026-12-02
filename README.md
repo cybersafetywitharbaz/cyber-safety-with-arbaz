@@ -4,7 +4,7 @@
 
 I am a cyber security learner building practical, hands-on skills — and documenting every lab in public. My focus is the **VAPT / SOC Analyst / Blue Team** path: web application security, networking, Linux, and defensive security.
 
-> **Progress at a glance (2 Dec 2026):** PortSwigger Web Security Academy **239 / 274** labs solved · SOCSimulator **4 / 5** free labs solved (+150 XP) · TryHackMe **42 rooms** completed · Hack The Box Academy **Level 14** · OverTheWire Bandit **28 / 34** levels · Cisco + IBM certified · Ezitech SOC Analyst internship (trial started 2 Dec, Task 1 submitted, in review).
+> **Progress at a glance (2 Dec 2026):** PortSwigger Web Security Academy **239 / 274** labs solved · SOCSimulator **4 / 5** free labs solved (+150 XP) · TryHackMe **43 rooms** completed (Level 7 Adept) · Advent of Cyber 2026 Day 1 solved 10/10 · Hack The Box Academy **Level 14** · OverTheWire Bandit **28 / 34** levels · Cisco + IBM certified · Ezitech SOC Analyst internship (trial started 2 Dec, Task 1 submitted, in review) · Fiverr **4 gigs live**.
 
 ## About
 
@@ -33,9 +33,9 @@ I am a cyber security learner building practical, hands-on skills — and docume
 | Networking Basics | Completed | Nov 2026 |
 | Introduction to Cybersecurity | Completed | Sep 2026 |
 
-**Currently enrolled (free, self-paced):** Linux Essentials, The Cybersecurity Landscape, Understanding Threats and Attacks (enrolment in progress).
+**Currently enrolled (free, self-paced):** Linux Essentials, The Cybersecurity Landscape (Lesson 11 of 20). **Understanding Threats and Attacks — completed 28 Nov 2026, final quiz 100% (18/18); certificate pending gradebook sync.**
 
-**Also enrolled:** DigiSkills Batch 05 — **AIP301 (Artificial Intelligence for Professionals)** and **FRL101 (Freelancing)**; classes start 1 Dec 2026.
+**Also enrolled:** DigiSkills Batch 05 — **AIP301 (Artificial Intelligence for Professionals)** and **FRL101 (Freelancing)**; Weeks 1 and 2 complete (2 Dec 2026).
 
 **Verify my badges:** [Credly wallet](https://www.credly.com/users/arbaz-ahmed-naveed/badges/credly)
 
@@ -54,30 +54,40 @@ Every solved lab has a full write-up (Lab Name, Vulnerability Type, Difficulty, 
 
 Write-up count = files present in [`labs/`](https://github.com/cybersafetywitharbaz/cyber-safety-with-arbaz/tree/main/labs). A solved lab may not have a write-up file yet.
 
-| Topic | Solved | Write-ups in repo |
-|---|---|---|
-| SQL Injection | 15/18 | 15 |
-| Cross-Site Scripting (XSS) | 29/30 | 29 |
-| Authentication | 6/14 | 6 |
-| Path Traversal | 5/6 | 5 |
-| Business Logic | 12/12 — topic complete | 11 |
-| Information Disclosure | 1/5 | 1 |
-| Access Control | 10/13 | 10 |
-| CSRF | 11/11 — topic complete | 11 |
-| SSRF | 5/7 | 5 |
-| XXE | 4/9 | 4 |
-| SSTI | 5/7 | 5 |
-| OS Command Injection | 3/5 | 3 |
-| File Upload | 0/7 | 0 |
-| JWT | 8/8 — topic complete | 8 |
-| OAuth | 6/6 — topic complete | 6 |
-| HTTP Host Header | 7/7 — topic complete | 7 |
-| WebSockets | 3/3 — topic complete | 3 |
-| Web Cache Poisoning | 12/13 | 12 |
-| Web Cache Deception | 5/5 — topic complete | 5 |
-| Insecure Deserialization | 5/10 | 5 |
-| Clickjacking | 5/5 — topic complete | 5 |
-| CORS | in progress | 0 |
+| Topic | Solved |
+|---|---|
+| SQL Injection | 15/18 |
+| Cross-Site Scripting (XSS) | 29/30 |
+| Authentication | 6/14 |
+| Path Traversal | 5/6 |
+| Business Logic | 12/12 — topic complete |
+| Information Disclosure | 4/5 |
+| Access Control | 13/13 — topic complete |
+| CSRF | 11/11 — topic complete |
+| SSRF | 5/7 |
+| XXE | 7/9 |
+| SSTI | 7/7 — topic complete |
+| OS Command Injection | 3/5 |
+| File Upload | 0/7 |
+| JWT | 8/8 — topic complete |
+| OAuth | 6/6 — topic complete |
+| HTTP Host Header | 7/7 — topic complete |
+| WebSockets | 3/3 — topic complete |
+| Web Cache Poisoning | 12/13 |
+| Web Cache Deception | 5/5 — topic complete |
+| Insecure Deserialization | 5/10 |
+| Clickjacking | 5/5 — topic complete |
+| CORS | 2/3 |
+| DOM-based | 6/7 |
+| Prototype Pollution | 10/10 — topic complete |
+| GraphQL API vulnerabilities | 5/5 — topic complete |
+| NoSQL injection | 4/4 — topic complete |
+| API Testing | 5/5 — topic complete |
+| Request Smuggling | 16/22 |
+| Race Conditions | 6/6 — topic complete |
+| Essential Skills | 4/4 — topic complete |
+| Web LLM Attacks | 8/8 — topic complete |
+| MCP Server Vulnerabilities | 6/6 — topic complete |
 
 **Total: 239 / 274 labs solved.** Full running log: [`labs/portswigger-labs-progress.md`](labs/portswigger-labs-progress.md).
 
@@ -105,8 +115,8 @@ Also in progress: Ezitech Cyber Security Internship — SOC Analyst track, 1 mon
 - **Access Control:** 13/13 — topic complete (Labs 5–7 solved 29 Nov 2026 by re-deriving fresh API keys on new instances)
 - **CSRF:** 11/11 — topic complete
 - **SSRF:** 5/7
-- **XXE:** 5/9 + 2 answers found (Lab 5 solved 29 Nov 2026 by re-deriving the fresh hostname; Labs 2 and 7 still need fresh re-derives)
-- **SSTI:** 5/7 + 2 answers found (submit in your own browser)
+- **XXE:** 7/9 (Lab 5 solved 29 Nov 2026 by re-deriving the fresh hostname; Labs 2 and 7 still need fresh re-derives)
+- **SSTI:** 7/7 — topic complete
 - **OS Command Injection:** 3/5
 - **JWT:** 8/8 — topic complete
 - **OAuth:** 6/6 — topic complete
@@ -117,7 +127,7 @@ Also in progress: Ezitech Cyber Security Internship — SOC Analyst track, 1 mon
 - **Insecure Deserialization:** 5/10 (Labs 1, 2, 3, 4 + 9 solved 27 Nov 2026; Labs 5, 6, 7, 8 blocked — Academy edge outage, all instances HTTP 504 since ~09:43 PKT; Lab 10 blocked — PHAR file safety flag)
 - **Clickjacking:** 5/5 — topic complete (Labs 1–5 solved 28 Nov 2026, incl. frame-buster bypass via iframe sandbox and multistep sweep)
 - **CORS:** 2/3 (Lab 3 deferred — victim-side stock subdomain blocker; retry much later)
-- **DOM-based vulnerabilities:** 5/7 (Labs 1, 2, 3, 5, 7 solved 28 Nov 2026; Labs 4 and 6 blocked — no victim delivery: Lab 4's exploit server has no Deliver button, Lab 6 has no exploit server link)
+- **DOM-based vulnerabilities:** 6/7 (Lab 4 solved 2 Dec 2026 — "View exploit" click delivers the exploit; Lab 6 blocked — no exploit server link)
 - **Prototype Pollution:** 10/10 — topic complete (Lab 5 solved 29 Nov 2026 — official payload verbatim as first deliver)
 - **GraphQL API vulnerabilities:** 5/5 — topic complete (Labs 1–5 solved 28 Nov 2026, incl. hidden GET /api endpoint, introspection newline bypass, alias brute-force bypass, CSRF over GraphQL via form-encoded mutation)
 - **NoSQL injection:** 4/4 — topic complete (Lab 3 solved 29 Nov 2026 — `$where` healthy in a later window, admin password extracted char-by-char)
@@ -178,9 +188,11 @@ Also in progress: Ezitech Cyber Security Internship — SOC Analyst track, 1 mon
 - [Exploiting a mass assignment vulnerability](labs/portswigger-api-testing-lab-04-mass-assignment.md)
 - [Exploiting server-side parameter pollution in a REST URL](labs/portswigger-api-testing-lab-05-parameter-pollution-rest-url.md)
 
-### TryHackMe — 42 rooms completed (Level 34)
+### TryHackMe — 43 rooms completed (Level 7 Adept, 0x7)
 
-Profile: [tryhackme.com/p/arbazchuahan](https://tryhackme.com/p/arbazchuahan) — 2,864 points, Top 15%, 2-day streak. Paths: Pre Security 43%, SOC Level 1 in progress.
+Profile: [tryhackme.com/p/arbazchuahan](https://tryhackme.com/p/arbazchuahan) — Top 15%, Silver league, Capability Score 34. Paths: Pre Security, SOC Level 1 in progress.
+
+**Advent of Cyber 2026:** Day 1 "Who's Home?" (User Accounts) solved 10/10 on 2 Dec 2026 — [write-up](labs/tryhackme-advent-of-cyber-2026-day1-whos-home.md). Rooms stay open until 31 Dec 2026.
 
 See [`labs/tryhackme-progress-2026-11-24.md`](labs/tryhackme-progress-2026-11-24.md) for the room list.
 
@@ -198,7 +210,7 @@ Free SSH wargame (overthewire.org) — Linux command line and file handling. Lev
 
 - **Upwork — Project Catalog service (live):** [I will create a cybersecurity awareness guide and checklist — $10](https://www.upwork.com/services/product/writing-translation-i-will-create-a-cybersecurity-awareness-guide-and-checklist-2125590205713245071)
 - **Upwork profile:** [upwork.com/freelancers/~0178b512a0dd671156](https://www.upwork.com/freelancers/~0178b512a0dd671156)
-- **Fiverr portfolio:** [fiverr.com/users/saqigraphicdesg/portfolio](https://www.fiverr.com/users/saqigraphicdesg/portfolio)
+- **Fiverr portfolio:** [fiverr.com/users/saqigraphicdesg/portfolio](https://www.fiverr.com/users/saqigraphicdesg/portfolio) — 4 gigs live: cybersecurity awareness guide, WordPress Elementor websites, WordPress business site, social media design ([newest gig](http://www.fiverr.com/s/43b78rl))
 - **Freelancer.com:** [freelancer.com/u/cyberwitharbaz](https://www.freelancer.com/u/cyberwitharbaz)
 - **PeoplePerHour:** profile live (free plan)
 
@@ -209,7 +221,7 @@ I offer cybersecurity awareness guides and checklists, and basic website vulnera
 Cyber security awareness videos in Urdu — scams, OTP fraud, deepfakes, session hijacking, mobile security.
 
 - **YouTube:** [youtube.com/@cybersafearbaz](https://youtube.com/@cybersafearbaz)
-- **Instagram:** [instagram.com/cybersafetywitharbaz](https://www.instagram.com/cybersafetywitharbaz)
+- **Instagram:** [instagram.com/cybersafetywitharbaz2](https://www.instagram.com/cybersafetywitharbaz2) (new Creator account, warm-up in progress)
 - **LinkedIn:** [linkedin.com/in/arbaz-ahmed-naveed-533699381](https://www.linkedin.com/in/arbaz-ahmed-naveed-533699381)
 
 ## Education
