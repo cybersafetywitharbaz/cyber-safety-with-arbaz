@@ -1,0 +1,29 @@
+Falcons Sports Club API — Log Triage
+========================================
+Total log entries parsed : 500
+Failed requests (>=400)  : 75
+Suspicious IPs flagged   : 3
+
+IP 185.220.101.37: 18 failed requests in 1 minute (2026-12-02 10:01:02+05:00 to 2026-12-02 10:01:48+05:00)
+  total failed: 18, statuses: [429], endpoints: ['/api/bookings']
+IP 45.148.10.91: 14 failed requests in 1 minute (2026-12-02 09:22:13+05:00 to 2026-12-02 09:22:45+05:00)
+  total failed: 23, statuses: [401, 429], endpoints: ['/api/bookings', '/api/login']
+IP 91.240.118.200: 9 failed requests in 1 minute (2026-12-02 10:37:01+05:00 to 2026-12-02 10:37:35+05:00)
+  total failed: 9, statuses: [401], endpoints: ['/api/login']
+
+Top endpoints by failed requests:
+  /api/bookings: 31
+  /api/login: 23
+  /api/unknown-page: 12
+  /api/bookings/1024: 7
+  /api/members: 1
+  /api/slots: 1
+
+Status code breakdown:
+  200: 329
+  201: 51
+  204: 45
+  401: 23
+  404: 12
+  429: 27
+  500: 13

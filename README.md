@@ -4,7 +4,7 @@
 
 I am a cyber security learner building practical, hands-on skills — and documenting every lab in public. My focus is the **VAPT / SOC Analyst / Blue Team** path: web application security, networking, Linux, and defensive security.
 
-> **Progress at a glance (2 Dec 2026):** PortSwigger Web Security Academy **239 / 274** labs solved · SOCSimulator **4 / 5** free labs solved (+150 XP) · TryHackMe **42 rooms** completed · Hack The Box Academy **Level 14** · OverTheWire Bandit **28 / 34** levels · Cisco + IBM certified.
+> **Progress at a glance (2 Dec 2026):** PortSwigger Web Security Academy **239 / 274** labs solved · SOCSimulator **4 / 5** free labs solved (+150 XP) · TryHackMe **42 rooms** completed · Hack The Box Academy **Level 14** · OverTheWire Bandit **28 / 34** levels · Cisco + IBM certified · Ezitech SOC Analyst internship (trial started 2 Dec, Task 1 due 4 Dec).
 
 ## About
 
@@ -92,7 +92,7 @@ Real-machine SOC investigation labs (free tier), each solved end to end with a f
 
 Remaining free lab: Midnight Upload.
 
-Also in progress: Ezitech Cyber Security Internship application — SOC Analyst track, 1 month (interview in progress, not yet accepted).
+Also in progress: Ezitech Cyber Security Internship — SOC Analyst track, 1 month (trial started 2 Dec 2026, Intern ID ETI-40704, trial until 9 Dec). Task 1 "Generate and Analyze Sample API Logs" (Falcons Sports Club API, due 4 Dec) — draft scripts ready in [`labs/ezitech-task1/`](labs/ezitech-task1/) (500 log entries, 3 attacker IPs flagged). Working hours 8 AM–4 PM Pakistan time.
 
 ### PortSwigger Web Security Academy — 239 / 274 labs solved
 
