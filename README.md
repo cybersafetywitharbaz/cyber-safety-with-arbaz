@@ -4,7 +4,7 @@
 
 I am a cyber security learner building practical, hands-on skills — and documenting every lab in public. My focus is the **VAPT / SOC Analyst / Blue Team** path: web application security, networking, Linux, and defensive security.
 
-> **Progress at a glance (2 Dec 2026):** PortSwigger Web Security Academy **239 / 274** labs solved · SOCSimulator **3 / 5** free labs solved (+100 XP) · TryHackMe **42 rooms** completed · Hack The Box Academy **Level 14** · OverTheWire Bandit **28 / 34** levels · Cisco + IBM certified.
+> **Progress at a glance (2 Dec 2026):** PortSwigger Web Security Academy **239 / 274** labs solved · SOCSimulator **4 / 5** free labs solved (+150 XP) · TryHackMe **42 rooms** completed · Hack The Box Academy **Level 14** · OverTheWire Bandit **28 / 34** levels · Cisco + IBM certified.
 
 ## About
 
@@ -81,15 +81,18 @@ Write-up count = files present in [`labs/`](https://github.com/cybersafetywithar
 
 **Total: 239 / 274 labs solved.** Full running log: [`labs/portswigger-labs-progress.md`](labs/portswigger-labs-progress.md).
 
-### SOCSimulator — 3 / 5 free labs solved (+100 XP)
+### SOCSimulator — 4 / 5 free labs solved (+150 XP)
 
 Real-machine SOC investigation labs (free tier), each solved end to end with a full write-up:
 
 - [Invoice Number Nine](labs/socsimulator-invoice-number-nine.md) — Easy, 7/7 tasks, +25 XP (2 Dec 2026): phishing investigation — lookalike domain, 5 mailboxes, reused password from an attacker IP
 - [Who Said Yes](labs/socsimulator-who-said-yes.md) — Easy, 8/8 tasks, +25 XP, "First blood" (2 Dec 2026): MFA fatigue attack — 14 denied pushes, rogue Android device, Tenant Admin Console
 - [Exposure Tuesday](labs/socsimulator-exposure-tuesday.md) — Intermediate, 8/8 tasks, 7/7 findings, +50 XP (2 Dec 2026): Courier MFT arbitrary file write — real finding 298731, firewall rule order, blast radius to the backup server
+- [Quiet Beacon](labs/socsimulator-quiet-beacon.md) — Intermediate, 7/7 tasks, +50 XP (2 Dec 2026): "Tollgate" loader — ~once-a-minute HTTP beacons from HF-WS-114, sinkhole DNS name jsassets-cdn.example, DNS exfiltration via cdn-metrics.example
 
-Remaining free labs: Quiet Beacon and Midnight Upload (in progress).
+Remaining free lab: Midnight Upload.
+
+Also in progress: Ezitech Cyber Security Internship application — SOC Analyst track, 1 month (interview in progress, not yet accepted).
 
 ### PortSwigger Web Security Academy — 239 / 274 labs solved
 
