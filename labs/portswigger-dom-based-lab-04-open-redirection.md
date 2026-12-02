@@ -64,3 +64,11 @@ Re-launch Lab 4 from the browser so a fresh exploit server (with a
 working Deliver button) is provisioned, then store the same redirect
 exploit and deliver it to the victim. Alternatively deliver the crafted
 URL to the victim from the browser's "Deliver exploit to victim" button.
+
+## SOLVED 2 Dec 2026 — "View exploit" IS the delivery path
+
+- **Fresh instance:** https://0a3200bb03fbccd08032b3e3008f0044.web-security-academy.net/ — exploit server https://exploit-0acc00c70306cc638067b29c01ba0084.exploit-server.net/exploit.
+- **Stored payload:** `<script>location='https://0a3200bb03fbccd08032b3e3008f0044.web-security-academy.net/post?postId=4&url=https://exploit-0acc00c70306cc638067b29c01ba0084.exploit-server.net/'</script>`
+- **What worked:** the exploit server STILL shows no "Deliver exploit to victim" button (only Store / View exploit / Access log) — but clicking **"View exploit"** visited the crafted URL `post?postId=4&url=https://<exploit-server>/`, the "Back to Blog" link redirected to the exploit server, and the lab flipped to **"LAB Solved"** (banner verified on the lab home page).
+- **Lesson:** the 28 Nov conclusion ("no delivery path exists") was wrong. On labs whose exploit server lacks a Deliver button, **View exploit itself performs the victim visit** — the exploit page load IS the delivery. Do not wait for a Deliver button on this lab family.
+- **Totals after this solve: PortSwigger 239/274, DOM-based 6/7** (only Lab 6 remains).
