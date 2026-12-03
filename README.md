@@ -4,7 +4,7 @@
 
 I am a cyber security learner building practical, hands-on skills — and documenting every lab in public. My focus is the **VAPT / SOC Analyst / Blue Team** path: web application security, networking, Linux, and defensive security.
 
-> **Progress at a glance (2 Dec 2026):** PortSwigger Web Security Academy **239 / 274** labs solved · SOCSimulator **4 / 5** free labs solved (+150 XP) · TryHackMe **43 rooms** completed (Level 7 Adept) · Advent of Cyber 2026 Day 1 solved 10/10 · Hack The Box Academy **Level 14** · OverTheWire Bandit **28 / 34** levels · Cisco + IBM certified · Ezitech SOC Analyst internship (trial started 2 Dec, Task 1 submitted, in review) · Fiverr **4 gigs live**.
+> **Progress at a glance (2 Dec 2026):** PortSwigger Web Security Academy **239 / 274** labs solved · SOCSimulator **4 / 5** free labs + 3 free operations solved (+275 XP) · TryHackMe **43 rooms** completed (Level 7 Adept) · Advent of Cyber 2026 Day 1 solved 10/10 · Hack The Box Academy **Level 14** · OverTheWire Bandit **28 / 34** levels · Cisco + IBM certified · Ezitech SOC Analyst internship (trial started 2 Dec, Task 1 submitted, in review) · Fiverr **4 gigs live**.
 
 ## About
 
@@ -91,7 +91,7 @@ Write-up count = files present in [`labs/`](https://github.com/cybersafetywithar
 
 **Total: 239 / 274 labs solved.** Full running log: [`labs/portswigger-labs-progress.md`](labs/portswigger-labs-progress.md).
 
-### SOCSimulator — 4 / 5 free labs solved (+150 XP)
+### SOCSimulator — 4 / 5 free labs + 3 free operations solved (+275 XP)
 
 Real-machine SOC investigation labs (free tier), each solved end to end with a full write-up:
 
@@ -99,6 +99,14 @@ Real-machine SOC investigation labs (free tier), each solved end to end with a f
 - [Who Said Yes](labs/socsimulator-who-said-yes.md) — Easy, 8/8 tasks, +25 XP, "First blood" (2 Dec 2026): MFA fatigue attack — 14 denied pushes, rogue Android device, Tenant Admin Console
 - [Exposure Tuesday](labs/socsimulator-exposure-tuesday.md) — Intermediate, 8/8 tasks, 7/7 findings, +50 XP (2 Dec 2026): Courier MFT arbitrary file write — real finding 298731, firewall rule order, blast radius to the backup server
 - [Quiet Beacon](labs/socsimulator-quiet-beacon.md) — Intermediate, 7/7 tasks, +50 XP (2 Dec 2026): "Tollgate" loader — ~once-a-minute HTTP beacons from HF-WS-114, sinkhole DNS name jsassets-cdn.example, DNS exfiltration via cdn-metrics.example
+
+Free operations solved (3 Dec 2026, +125 XP):
+
+- [Who Else Clicked?](labs/socsimulator-who-else-clicked.md) — Investigation, Intermediate, 11/11 tasks, +50 XP: AiTM phishing — fake rota portal, 200 sent / 4 compromised, joined device + inbox rule persistence
+- [Poster with a Poisoned QR](labs/socsimulator-poster-poisoned-qr.md) — Intermediate, 10/10 tasks, +50 XP: Google sign-in relay kit via email + poster QR — attacker-enrolled passkey survived the password reset
+- [Call This Number](labs/socsimulator-call-this-number.md) — Walkthrough, Easy, 6/6 tasks, +25 XP: debt-relief vishing — 9 mailboxes, 1412s call, earnings statement mailed out
+
+Total XP 410, LVL02 Palisade, 410/500 toward Gatekeeper.
 
 Remaining free lab: Midnight Upload.
 
