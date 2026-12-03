@@ -1,0 +1,40 @@
+Falcons Sports Club API — Sigma Rule Trigger Test
+Rule: falcons_api_abuse_sigma.yml
+  selection : sc-status in {429, 401}
+  correlation: event_count, group-by c-ip, timespan 60s, gte 5
+Log file: ../task1/falcons_api.log (500 entries, 50 failed 429/401)
+
+IP 185.220.101.37: max 18 failed in 60s (2026-12-02 10:01:02+05:00 to 2026-12-02 10:01:48+05:00) — TRIGGERS RULE
+IP 45.148.10.91: max 14 failed in 60s (2026-12-02 09:22:13+05:00 to 2026-12-02 09:22:45+05:00) — TRIGGERS RULE
+IP 91.240.118.200: max 9 failed in 60s (2026-12-02 10:37:01+05:00 to 2026-12-02 10:37:35+05:00) — TRIGGERS RULE
+
+RESULT: 3 of 3 failed-request IPs trigger the rule (185.220.101.37, 45.148.10.91, 91.240.118.200)
+
+--- Triggering window: 185.220.101.37 — 18 failed requests in 60s (2026-12-02 10:01:02+05:00 to 2026-12-02 10:01:48+05:00) ---
+  185.220.101.37 - - [02/Dec/2026:10:01:02 +0500] "POST /api/bookings HTTP/1.1" 429 190 "-" "python-requests/2.32.3"
+  185.220.101.37 - - [02/Dec/2026:10:01:06 +0500] "POST /api/bookings HTTP/1.1" 429 190 "-" "python-requests/2.32.3"
+  185.220.101.37 - - [02/Dec/2026:10:01:13 +0500] "POST /api/bookings HTTP/1.1" 429 190 "-" "python-requests/2.32.3"
+  185.220.101.37 - - [02/Dec/2026:10:01:14 +0500] "POST /api/bookings HTTP/1.1" 429 190 "-" "python-requests/2.32.3"
+  185.220.101.37 - - [02/Dec/2026:10:01:16 +0500] "POST /api/bookings HTTP/1.1" 429 190 "-" "python-requests/2.32.3"
+  185.220.101.37 - - [02/Dec/2026:10:01:19 +0500] "POST /api/bookings HTTP/1.1" 429 190 "-" "python-requests/2.32.3"
+  ... and 12 more in the same window
+
+--- Triggering window: 45.148.10.91 — 14 failed requests in 60s (2026-12-02 09:22:13+05:00 to 2026-12-02 09:22:45+05:00) ---
+  45.148.10.91 - - [02/Dec/2026:09:22:13 +0500] "POST /api/login HTTP/1.1" 401 190 "-" "python-requests/2.32.3"
+  45.148.10.91 - - [02/Dec/2026:09:22:15 +0500] "POST /api/login HTTP/1.1" 401 190 "-" "python-requests/2.32.3"
+  45.148.10.91 - - [02/Dec/2026:09:22:18 +0500] "POST /api/login HTTP/1.1" 401 190 "-" "python-requests/2.32.3"
+  45.148.10.91 - - [02/Dec/2026:09:22:20 +0500] "POST /api/login HTTP/1.1" 401 190 "-" "python-requests/2.32.3"
+  45.148.10.91 - - [02/Dec/2026:09:22:22 +0500] "POST /api/login HTTP/1.1" 401 190 "-" "python-requests/2.32.3"
+  45.148.10.91 - - [02/Dec/2026:09:22:24 +0500] "POST /api/login HTTP/1.1" 401 190 "-" "python-requests/2.32.3"
+  ... and 8 more in the same window
+
+--- Triggering window: 91.240.118.200 — 9 failed requests in 60s (2026-12-02 10:37:01+05:00 to 2026-12-02 10:37:35+05:00) ---
+  91.240.118.200 - - [02/Dec/2026:10:37:01 +0500] "POST /api/login HTTP/1.1" 401 190 "-" "python-requests/2.32.3"
+  91.240.118.200 - - [02/Dec/2026:10:37:09 +0500] "POST /api/login HTTP/1.1" 401 190 "-" "python-requests/2.32.3"
+  91.240.118.200 - - [02/Dec/2026:10:37:09 +0500] "POST /api/login HTTP/1.1" 401 190 "-" "python-requests/2.32.3"
+  91.240.118.200 - - [02/Dec/2026:10:37:12 +0500] "POST /api/login HTTP/1.1" 401 190 "-" "python-requests/2.32.3"
+  91.240.118.200 - - [02/Dec/2026:10:37:16 +0500] "POST /api/login HTTP/1.1" 401 190 "-" "python-requests/2.32.3"
+  91.240.118.200 - - [02/Dec/2026:10:37:18 +0500] "POST /api/login HTTP/1.1" 401 190 "-" "python-requests/2.32.3"
+  ... and 3 more in the same window
+
+Verdict: the rule fires on exactly the 3 attacker IPs from Task 1 and on no legitimate IP.

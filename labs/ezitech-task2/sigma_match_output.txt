@@ -1,0 +1,157 @@
+Parsing Sigma rules
+2026-12-02T09:22:13+05:00 [low] Falcons Sports Club API Abuse - Failed API Request (ec7570d8-06a4-40fa-bc59-8a8bf18a6507)
+  event: events.jsonl#52
+  sc-status: 401
+2026-12-02T09:22:15+05:00 [low] Falcons Sports Club API Abuse - Failed API Request (ec7570d8-06a4-40fa-bc59-8a8bf18a6507)
+  event: events.jsonl#53
+  sc-status: 401
+2026-12-02T09:22:18+05:00 [low] Falcons Sports Club API Abuse - Failed API Request (ec7570d8-06a4-40fa-bc59-8a8bf18a6507)
+  event: events.jsonl#55
+  sc-status: 401
+2026-12-02T09:22:20+05:00 [low] Falcons Sports Club API Abuse - Failed API Request (ec7570d8-06a4-40fa-bc59-8a8bf18a6507)
+  event: events.jsonl#56
+  sc-status: 401
+2026-12-02T09:22:22+05:00 [low] Falcons Sports Club API Abuse - Failed API Request (ec7570d8-06a4-40fa-bc59-8a8bf18a6507)
+  event: events.jsonl#59
+  sc-status: 401
+2026-12-02T09:22:24+05:00 [low] Falcons Sports Club API Abuse - Failed API Request (ec7570d8-06a4-40fa-bc59-8a8bf18a6507)
+  event: events.jsonl#60
+  sc-status: 401
+2026-12-02T09:22:25+05:00 [low] Falcons Sports Club API Abuse - Failed API Request (ec7570d8-06a4-40fa-bc59-8a8bf18a6507)
+  event: events.jsonl#61
+  sc-status: 401
+2026-12-02T09:22:29+05:00 [low] Falcons Sports Club API Abuse - Failed API Request (ec7570d8-06a4-40fa-bc59-8a8bf18a6507)
+  event: events.jsonl#62
+  sc-status: 401
+2026-12-02T09:22:34+05:00 [low] Falcons Sports Club API Abuse - Failed API Request (ec7570d8-06a4-40fa-bc59-8a8bf18a6507)
+  event: events.jsonl#63
+  sc-status: 401
+2026-12-02T09:22:35+05:00 [low] Falcons Sports Club API Abuse - Failed API Request (ec7570d8-06a4-40fa-bc59-8a8bf18a6507)
+  event: events.jsonl#64
+  sc-status: 401
+2026-12-02T09:22:38+05:00 [low] Falcons Sports Club API Abuse - Failed API Request (ec7570d8-06a4-40fa-bc59-8a8bf18a6507)
+  event: events.jsonl#65
+  sc-status: 401
+2026-12-02T09:22:41+05:00 [low] Falcons Sports Club API Abuse - Failed API Request (ec7570d8-06a4-40fa-bc59-8a8bf18a6507)
+  event: events.jsonl#66
+  sc-status: 401
+2026-12-02T09:22:44+05:00 [low] Falcons Sports Club API Abuse - Failed API Request (ec7570d8-06a4-40fa-bc59-8a8bf18a6507)
+  event: events.jsonl#67
+  sc-status: 401
+2026-12-02T09:22:45+05:00 [low] Falcons Sports Club API Abuse - Failed API Request (ec7570d8-06a4-40fa-bc59-8a8bf18a6507)
+  event: events.jsonl#68
+  sc-status: 401
+2026-12-02T10:01:02+05:00 [low] Falcons Sports Club API Abuse - Failed API Request (ec7570d8-06a4-40fa-bc59-8a8bf18a6507)
+  event: events.jsonl#173
+  sc-status: 429
+2026-12-02T10:01:06+05:00 [low] Falcons Sports Club API Abuse - Failed API Request (ec7570d8-06a4-40fa-bc59-8a8bf18a6507)
+  event: events.jsonl#174
+  sc-status: 429
+2026-12-02T10:01:13+05:00 [low] Falcons Sports Club API Abuse - Failed API Request (ec7570d8-06a4-40fa-bc59-8a8bf18a6507)
+  event: events.jsonl#176
+  sc-status: 429
+2026-12-02T10:01:14+05:00 [low] Falcons Sports Club API Abuse - Failed API Request (ec7570d8-06a4-40fa-bc59-8a8bf18a6507)
+  event: events.jsonl#177
+  sc-status: 429
+2026-12-02T10:01:16+05:00 [low] Falcons Sports Club API Abuse - Failed API Request (ec7570d8-06a4-40fa-bc59-8a8bf18a6507)
+  event: events.jsonl#178
+  sc-status: 429
+2026-12-02T10:01:19+05:00 [low] Falcons Sports Club API Abuse - Failed API Request (ec7570d8-06a4-40fa-bc59-8a8bf18a6507)
+  event: events.jsonl#180
+  sc-status: 429
+2026-12-02T10:01:20+05:00 [low] Falcons Sports Club API Abuse - Failed API Request (ec7570d8-06a4-40fa-bc59-8a8bf18a6507)
+  event: events.jsonl#181
+  sc-status: 429
+2026-12-02T10:01:20+05:00 [low] Falcons Sports Club API Abuse - Failed API Request (ec7570d8-06a4-40fa-bc59-8a8bf18a6507)
+  event: events.jsonl#182
+  sc-status: 429
+2026-12-02T10:01:23+05:00 [low] Falcons Sports Club API Abuse - Failed API Request (ec7570d8-06a4-40fa-bc59-8a8bf18a6507)
+  event: events.jsonl#184
+  sc-status: 429
+2026-12-02T10:01:23+05:00 [low] Falcons Sports Club API Abuse - Failed API Request (ec7570d8-06a4-40fa-bc59-8a8bf18a6507)
+  event: events.jsonl#185
+  sc-status: 429
+2026-12-02T10:01:26+05:00 [low] Falcons Sports Club API Abuse - Failed API Request (ec7570d8-06a4-40fa-bc59-8a8bf18a6507)
+  event: events.jsonl#186
+  sc-status: 429
+2026-12-02T10:01:29+05:00 [low] Falcons Sports Club API Abuse - Failed API Request (ec7570d8-06a4-40fa-bc59-8a8bf18a6507)
+  event: events.jsonl#187
+  sc-status: 429
+2026-12-02T10:01:30+05:00 [low] Falcons Sports Club API Abuse - Failed API Request (ec7570d8-06a4-40fa-bc59-8a8bf18a6507)
+  event: events.jsonl#188
+  sc-status: 429
+2026-12-02T10:01:31+05:00 [low] Falcons Sports Club API Abuse - Failed API Request (ec7570d8-06a4-40fa-bc59-8a8bf18a6507)
+  event: events.jsonl#189
+  sc-status: 429
+2026-12-02T10:01:32+05:00 [low] Falcons Sports Club API Abuse - Failed API Request (ec7570d8-06a4-40fa-bc59-8a8bf18a6507)
+  event: events.jsonl#191
+  sc-status: 429
+2026-12-02T10:01:36+05:00 [low] Falcons Sports Club API Abuse - Failed API Request (ec7570d8-06a4-40fa-bc59-8a8bf18a6507)
+  event: events.jsonl#194
+  sc-status: 429
+2026-12-02T10:01:46+05:00 [low] Falcons Sports Club API Abuse - Failed API Request (ec7570d8-06a4-40fa-bc59-8a8bf18a6507)
+  event: events.jsonl#196
+  sc-status: 429
+2026-12-02T10:01:48+05:00 [low] Falcons Sports Club API Abuse - Failed API Request (ec7570d8-06a4-40fa-bc59-8a8bf18a6507)
+  event: events.jsonl#197
+  sc-status: 429
+2026-12-02T10:37:01+05:00 [low] Falcons Sports Club API Abuse - Failed API Request (ec7570d8-06a4-40fa-bc59-8a8bf18a6507)
+  event: events.jsonl#317
+  sc-status: 401
+2026-12-02T10:37:09+05:00 [low] Falcons Sports Club API Abuse - Failed API Request (ec7570d8-06a4-40fa-bc59-8a8bf18a6507)
+  event: events.jsonl#318
+  sc-status: 401
+2026-12-02T10:37:09+05:00 [low] Falcons Sports Club API Abuse - Failed API Request (ec7570d8-06a4-40fa-bc59-8a8bf18a6507)
+  event: events.jsonl#319
+  sc-status: 401
+2026-12-02T10:37:12+05:00 [low] Falcons Sports Club API Abuse - Failed API Request (ec7570d8-06a4-40fa-bc59-8a8bf18a6507)
+  event: events.jsonl#320
+  sc-status: 401
+2026-12-02T10:37:16+05:00 [low] Falcons Sports Club API Abuse - Failed API Request (ec7570d8-06a4-40fa-bc59-8a8bf18a6507)
+  event: events.jsonl#321
+  sc-status: 401
+2026-12-02T10:37:18+05:00 [low] Falcons Sports Club API Abuse - Failed API Request (ec7570d8-06a4-40fa-bc59-8a8bf18a6507)
+  event: events.jsonl#322
+  sc-status: 401
+2026-12-02T10:37:21+05:00 [low] Falcons Sports Club API Abuse - Failed API Request (ec7570d8-06a4-40fa-bc59-8a8bf18a6507)
+  event: events.jsonl#323
+  sc-status: 401
+2026-12-02T10:37:26+05:00 [low] Falcons Sports Club API Abuse - Failed API Request (ec7570d8-06a4-40fa-bc59-8a8bf18a6507)
+  event: events.jsonl#324
+  sc-status: 401
+2026-12-02T10:37:35+05:00 [low] Falcons Sports Club API Abuse - Failed API Request (ec7570d8-06a4-40fa-bc59-8a8bf18a6507)
+  event: events.jsonl#326
+  sc-status: 401
+2026-12-02T11:10:14+05:00 [low] Falcons Sports Club API Abuse - Failed API Request (ec7570d8-06a4-40fa-bc59-8a8bf18a6507)
+  event: events.jsonl#439
+  sc-status: 429
+2026-12-02T11:10:15+05:00 [low] Falcons Sports Club API Abuse - Failed API Request (ec7570d8-06a4-40fa-bc59-8a8bf18a6507)
+  event: events.jsonl#440
+  sc-status: 429
+2026-12-02T11:10:16+05:00 [low] Falcons Sports Club API Abuse - Failed API Request (ec7570d8-06a4-40fa-bc59-8a8bf18a6507)
+  event: events.jsonl#441
+  sc-status: 429
+2026-12-02T11:10:21+05:00 [low] Falcons Sports Club API Abuse - Failed API Request (ec7570d8-06a4-40fa-bc59-8a8bf18a6507)
+  event: events.jsonl#442
+  sc-status: 429
+2026-12-02T11:10:24+05:00 [low] Falcons Sports Club API Abuse - Failed API Request (ec7570d8-06a4-40fa-bc59-8a8bf18a6507)
+  event: events.jsonl#443
+  sc-status: 429
+2026-12-02T11:10:31+05:00 [low] Falcons Sports Club API Abuse - Failed API Request (ec7570d8-06a4-40fa-bc59-8a8bf18a6507)
+  event: events.jsonl#444
+  sc-status: 429
+2026-12-02T11:10:31+05:00 [low] Falcons Sports Club API Abuse - Failed API Request (ec7570d8-06a4-40fa-bc59-8a8bf18a6507)
+  event: events.jsonl#445
+  sc-status: 429
+2026-12-02T11:10:35+05:00 [low] Falcons Sports Club API Abuse - Failed API Request (ec7570d8-06a4-40fa-bc59-8a8bf18a6507)
+  event: events.jsonl#446
+  sc-status: 429
+2026-12-02T11:10:36+05:00 [low] Falcons Sports Club API Abuse - Failed API Request (ec7570d8-06a4-40fa-bc59-8a8bf18a6507)
+  event: events.jsonl#447
+  sc-status: 429
+500 events processed, 50 matches of 1 rule.
++----------------------------------------------------+-------+---------+
+| Rule                                               | Level | Matches |
++----------------------------------------------------+-------+---------+
+| Falcons Sports Club API Abuse - Failed API Request |  low  |      50 |
++----------------------------------------------------+-------+---------+

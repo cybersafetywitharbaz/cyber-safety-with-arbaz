@@ -1,0 +1,82 @@
+# Falcons Sports Club API Abuse Detection — Sigma Rule
+# Ezitech SOC Analyst trial, Task 2: "Create Sigma Rule for API Abuse Detection"
+# Intern: Arbaz Ahmed Naveed (ETI-40704) — 2026/12/03
+#
+# Two documents in one file (the modern Sigma correlation format):
+#   1. Detection rule — matches a single failed API request (HTTP 429 or 401).
+#   2. Correlation rule — fires when ONE source IP matches the detection rule
+#      5 or more times within 60 seconds (the Task 1 pattern).
+# NOTE: the old pipe syntax (condition: selection | count() by c-ip > 5) is
+# deprecated — pySigma / sigma-cli 4.x rejects it. Correlations replaced it.
+# ---------------------------------------------------------------------------
+title: Falcons Sports Club API Abuse - Failed API Request
+id: ec7570d8-06a4-40fa-bc59-8a8bf18a6507
+status: experimental
+description: |
+    Matches a single failed request against the Falcons Sports Club booking
+    API (Apache access log): HTTP 429 (Too Many Requests) or 401
+    (Unauthorized). On its own this is just one failed request — the
+    correlation rule in the second document of this file turns repeated
+    matches from one source IP into an alert.
+references:
+    - https://attack.mitre.org/techniques/T1190/
+    - https://attack.mitre.org/techniques/T1110/001/
+    - https://github.com/SigmaHQ/sigma
+author: Arbaz Ahmed Naveed
+date: 2026/12/03
+modified: 2026/12/03
+tags:
+    - attack.t1190
+    - attack.t1110.001
+logsource:
+    category: webserver
+    product: apache
+detection:
+    selection:
+        sc-status:
+            - 429
+            - 401
+    condition: selection
+falsepositives:
+    - A single 429 from a user who refreshed a busy page, or a single 401 from a mistyped password
+level: low
+---
+title: Falcons Sports Club API Abuse - Excessive Failed Requests From Single Source IP
+id: cdf17632-1d58-49c3-90a2-5b290d3ee512
+status: experimental
+description: |
+    Detects API abuse against the Falcons Sports Club booking API (and any
+    Apache webserver access log) when a single source IP generates 5 or more
+    HTTP 429 (Too Many Requests) or 401 (Unauthorized) responses within
+    60 seconds. This is the reusable, automated form of the manual triage
+    from Task 1, where three attacker IPs were found bursting failed requests
+    inside one-minute windows: 185.220.101.37 (18x 429 on /api/bookings),
+    45.148.10.91 (14x 401 on /api/login plus 9x 429 on /api/bookings) and
+    91.240.118.200 (9x 401 on /api/login). The 429 bursts are rate-limit
+    abuse / application-layer flooding; the 401 bursts on /api/login are
+    credential brute-force (password guessing) attempts.
+references:
+    - https://attack.mitre.org/techniques/T1190/
+    - https://attack.mitre.org/techniques/T1110/001/
+    - https://github.com/SigmaHQ/sigma
+author: Arbaz Ahmed Naveed
+date: 2026/12/03
+modified: 2026/12/03
+tags:
+    - attack.t1190
+    - attack.t1110.001
+correlation:
+    type: event_count
+    rules:
+        - ec7570d8-06a4-40fa-bc59-8a8bf18a6507
+    group-by:
+        - c-ip
+    timespan: 60s
+    condition:
+        gte: 5
+falsepositives:
+    - Legitimate users behind a shared NAT gateway or corporate proxy (many users share one public IP)
+    - A misconfigured client or script retrying failed requests in a tight loop
+    - Load balancer or monitoring health checks hitting a protected endpoint repeatedly
+    - A real user repeatedly mistyping their password or hammering refresh after a session expiry
+level: high
