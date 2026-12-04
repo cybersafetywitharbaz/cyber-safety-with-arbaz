@@ -1,7 +1,12 @@
 # Ezitech Task 2 — Create Sigma Rule for API Abuse Detection
 
 **Intern:** Arbaz Ahmed Naveed (ETI-40704) — SOC Analyst trial
-**Date:** 3 Dec 2026 | **Due:** Sat 5 Dec 2026 | **Status:** built + verified, NOT submitted
+**Date:** 3 Dec 2026 | **Due:** Sat 5 Dec 2026 | **Status:** Submitted — Approved 100/100 (4 Dec 2026)
+
+> **Follow-on:** the triage report and Jupyter Notebook that build on this
+> rule are in Task 3 — see `labs/ezitech-task3/triage_analysis.ipynb`
+> (notebook with detection results and FP/TP analysis) and
+> `labs/ezitech-task3/TRIAGE_REPORT.md` (manager-friendly report).
 
 ## What this is
 
@@ -117,8 +122,11 @@ task2/
     └── 3_trigger_log_line.png
 ```
 
-## Submission (for the parent — NOT done here)
+## Submission
 
-Per the brief: submit a public GitHub repo link + paste the rule code in the
-portal comment box (task https://portal.ezitech.org/intern/tasks/3138).
-Nothing has been submitted to the portal and nothing pushed to GitHub.
+Per the brief: a public GitHub repo link was submitted plus a short note in
+the portal comment box (task https://portal.ezitech.org/intern/tasks/3138).
+Submitted 3 Dec 2026; **reviewed and Approved 100/100 on 4 Dec 2026**.
+(Note: the portal comment field caps at 2000 characters, so the full rule
+could not be pasted there — a short pointer note was submitted instead and
+the complete rule is delivered via the GitHub repo link.)
