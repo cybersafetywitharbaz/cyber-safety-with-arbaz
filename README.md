@@ -4,7 +4,7 @@
 
 I am a cyber security learner building practical, hands-on skills — and documenting every lab in public. My focus is the **VAPT / SOC Analyst / Blue Team** path: web application security, networking, Linux, and defensive security.
 
-> **Progress at a glance (2 Dec 2026):** PortSwigger Web Security Academy **239 / 274** labs solved · SOCSimulator **4 / 5** free labs + 3 free operations solved (+275 XP) · TryHackMe **43 rooms** completed (Level 7 Adept) · Advent of Cyber 2026 Day 1 solved 10/10 · Hack The Box Academy **Level 14** · OverTheWire Bandit **28 / 34** levels · Cisco + IBM certified · Ezitech SOC Analyst internship (trial started 2 Dec, Task 1 submitted, in review) · Fiverr **4 gigs live**.
+> **Progress at a glance (2 Dec 2026):** PortSwigger Web Security Academy **239 / 274** labs solved · SOCSimulator **5 / 5** free labs + 3 free operations solved (+325 XP) · TryHackMe **44 rooms** completed (Level 7 Adept) · Advent of Cyber 2026 Days 1–2 solved 10/10 and 8/8 · Hack The Box Academy **Level 14** · OverTheWire Bandit **28 / 34** levels · Cisco + IBM certified · Ezitech SOC Analyst internship (trial started 2 Dec, Task 1 accepted 100/100, Task 2 submitted, in review) · Fiverr **4 gigs live**.
 
 ## About
 
@@ -91,7 +91,7 @@ Write-up count = files present in [`labs/`](https://github.com/cybersafetywithar
 
 **Total: 239 / 274 labs solved.** Full running log: [`labs/portswigger-labs-progress.md`](labs/portswigger-labs-progress.md).
 
-### SOCSimulator — 4 / 5 free labs + 3 free operations solved (+275 XP)
+### SOCSimulator — 5 / 5 free labs + 3 free operations solved (+325 XP)
 
 Real-machine SOC investigation labs (free tier), each solved end to end with a full write-up:
 
@@ -99,6 +99,7 @@ Real-machine SOC investigation labs (free tier), each solved end to end with a f
 - [Who Said Yes](labs/socsimulator-who-said-yes.md) — Easy, 8/8 tasks, +25 XP, "First blood" (2 Dec 2026): MFA fatigue attack — 14 denied pushes, rogue Android device, Tenant Admin Console
 - [Exposure Tuesday](labs/socsimulator-exposure-tuesday.md) — Intermediate, 8/8 tasks, 7/7 findings, +50 XP (2 Dec 2026): Courier MFT arbitrary file write — real finding 298731, firewall rule order, blast radius to the backup server
 - [Quiet Beacon](labs/socsimulator-quiet-beacon.md) — Intermediate, 7/7 tasks, +50 XP (2 Dec 2026): "Tollgate" loader — ~once-a-minute HTTP beacons from HF-WS-114, sinkhole DNS name jsassets-cdn.example, DNS exfiltration via cdn-metrics.example
+- [Midnight Upload](labs/socsimulator-midnight-upload.md) — Intermediate, 10/10 tasks, +50 XP (4 Dec 2026): SSH password-guessing → webshell → backdoor admin `svc-backup` → cron callback 203.0.113.86:4444, 51 signature PNGs exfiltrated
 
 Free operations solved (3 Dec 2026, +125 XP):
 
@@ -106,11 +107,11 @@ Free operations solved (3 Dec 2026, +125 XP):
 - [Poster with a Poisoned QR](labs/socsimulator-poster-poisoned-qr.md) — Intermediate, 10/10 tasks, +50 XP: Google sign-in relay kit via email + poster QR — attacker-enrolled passkey survived the password reset
 - [Call This Number](labs/socsimulator-call-this-number.md) — Walkthrough, Easy, 6/6 tasks, +25 XP: debt-relief vishing — 9 mailboxes, 1412s call, earnings statement mailed out
 
-Total XP 410, LVL02 Palisade, 410/500 toward Gatekeeper.
+Total XP 510, LVL03 Gatekeeper, leaderboard #91 overall, #7 this week.
 
-Remaining free lab: Midnight Upload.
+All 5 free labs complete. Next free batch: 8 Dec 2026 (2 free operations: MSSQL Brute Force, PrintNightmare).
 
-Also in progress: Ezitech Cyber Security Internship — SOC Analyst track, 1 month (trial started 2 Dec 2026, Intern ID ETI-40704, trial until 9 Dec). Task 1 "Generate and Analyze Sample API Logs" (Falcons Sports Club API, due 4 Dec) — SUBMITTED 2 Dec, in review; scripts in [`labs/ezitech-task1/`](labs/ezitech-task1/) (500 log entries, 3 attacker IPs flagged). Profile 6/7 complete (86%). Working hours 8 AM–4 PM Pakistan time.
+Also in progress: Ezitech Cyber Security Internship — SOC Analyst track, 1 month (trial started 2 Dec 2026, Intern ID ETI-40704, trial until 9 Dec). Task 1 "Generate and Analyze Sample API Logs" (Falcons Sports Club API, due 4 Dec) — ACCEPTED 3 Dec with 100/100; scripts in [`labs/ezitech-task1/`](labs/ezitech-task1/) (500 log entries, 3 attacker IPs flagged). Task 2 "Create Sigma Rule for API Abuse Detection" (due 5 Dec) — SUBMITTED 3 Dec, in review; rule + validation in [`labs/ezitech-task2/`](labs/ezitech-task2/). Profile 7/7 complete (100%). Working hours 8 AM–4 PM Pakistan time.
 
 ### PortSwigger Web Security Academy — 239 / 274 labs solved
 
@@ -229,7 +230,6 @@ I offer cybersecurity awareness guides and checklists, and basic website vulnera
 Cyber security awareness videos in Urdu — scams, OTP fraud, deepfakes, session hijacking, mobile security.
 
 - **YouTube:** [youtube.com/@cybersafearbaz](https://youtube.com/@cybersafearbaz)
-- **Instagram:** [instagram.com/cybersafetywitharbaz2](https://www.instagram.com/cybersafetywitharbaz2) (new Creator account, warm-up in progress)
 - **LinkedIn:** [linkedin.com/in/arbaz-ahmed-naveed-533699381](https://www.linkedin.com/in/arbaz-ahmed-naveed-533699381)
 
 ## Education
