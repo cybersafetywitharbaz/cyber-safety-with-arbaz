@@ -4,7 +4,7 @@
 
 I am a cyber security learner building practical, hands-on skills — and documenting every lab in public. My focus is the **VAPT / SOC Analyst / Blue Team** path: web application security, networking, Linux, and defensive security.
 
-> **Progress at a glance (2 Dec 2026):** PortSwigger Web Security Academy **239 / 274** labs solved · SOCSimulator **5 / 5** free labs + 3 free operations solved (+325 XP) · TryHackMe **44 rooms** completed (Level 7 Adept) · Advent of Cyber 2026 Days 1–2 solved 10/10 and 8/8 · Hack The Box Academy **Level 14** · OverTheWire Bandit **28 / 34** levels · Cisco + IBM certified · Ezitech SOC Analyst internship (trial started 2 Dec, Task 1 accepted 100/100, Task 2 submitted, in review) · Fiverr **4 gigs live**.
+> **Progress at a glance (4 Dec 2026):** PortSwigger Web Security Academy **239 / 274** labs solved · SOCSimulator **510 XP** (5 / 5 free labs + 3 free operations, LVL03 Gatekeeper) · TryHackMe **45 rooms** completed (Level 7 Adept) · Advent of Cyber 2026 Days 1–2 solved 10/10 and 8/8 + "Blue" room solved 100% · Hack The Box Academy **Level 14** · OverTheWire Bandit **28 / 34** levels · Cisco + IBM certified · Ezitech SOC Analyst internship (trial started 2 Dec, Task 1 accepted 100/100, Task 2 accepted 100/100, Task 3 submitted, in review) · Fiverr **4 gigs live**.
 
 ## About
 
@@ -111,7 +111,7 @@ Total XP 510, LVL03 Gatekeeper, leaderboard #91 overall, #7 this week.
 
 All 5 free labs complete. Next free batch: 8 Dec 2026 (2 free operations: MSSQL Brute Force, PrintNightmare).
 
-Also in progress: Ezitech Cyber Security Internship — SOC Analyst track, 1 month (trial started 2 Dec 2026, Intern ID ETI-40704, trial until 9 Dec). Task 1 "Generate and Analyze Sample API Logs" (Falcons Sports Club API, due 4 Dec) — ACCEPTED 3 Dec with 100/100; scripts in [`labs/ezitech-task1/`](labs/ezitech-task1/) (500 log entries, 3 attacker IPs flagged). Task 2 "Create Sigma Rule for API Abuse Detection" (due 5 Dec) — SUBMITTED 3 Dec, in review; rule + validation in [`labs/ezitech-task2/`](labs/ezitech-task2/). Profile 7/7 complete (100%). Working hours 8 AM–4 PM Pakistan time.
+Also in progress: Ezitech Cyber Security Internship — SOC Analyst track, 1 month (trial started 2 Dec 2026, Intern ID ETI-40704, trial until 9 Dec). Task 1 "Generate and Analyze Sample API Logs" (Falcons Sports Club API, due 4 Dec) — ACCEPTED 3 Dec with 100/100; scripts in [`labs/ezitech-task1/`](labs/ezitech-task1/) (500 log entries, 3 attacker IPs flagged). Task 2 "Create Sigma Rule for API Abuse Detection" (due 5 Dec) — ACCEPTED 4 Dec with 100/100; rule + validation in [`labs/ezitech-task2/`](labs/ezitech-task2/). Task 3 "Build Triage Report and False Positive Analysis" (due 6 Dec) — SUBMITTED 4 Dec, in review; notebook + report in [`labs/ezitech-task3/`](labs/ezitech-task3/) (TPR 100%, FPR 0%). Profile 7/7 complete (100%). Working hours 8 AM–4 PM Pakistan time.
 
 ### PortSwigger Web Security Academy — 239 / 274 labs solved
 
