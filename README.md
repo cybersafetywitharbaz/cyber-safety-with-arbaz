@@ -4,7 +4,7 @@
 
 I am a cyber security learner building practical, hands-on skills — and documenting every lab in public. My focus is the **VAPT / SOC Analyst / Blue Team** path: web application security, networking, Linux, and defensive security.
 
-> **Progress at a glance (4 Dec 2026):** PortSwigger Web Security Academy **239 / 274** labs solved · SOCSimulator **510 XP** (5 / 5 free labs + 3 free operations, LVL03 Gatekeeper) · TryHackMe **46 rooms** completed (Level 7 Adept) · Advent of Cyber 2026 Days 1–3 solved 10/10, 8/8 and 9/9 + "Blue" room solved 100% · Hack The Box Academy **Level 14** · OverTheWire Bandit **28 / 34** levels · Cisco + IBM certified · Ezitech SOC Analyst internship (trial started 2 Dec, Task 1 accepted 100/100, Task 2 accepted 100/100, trial project finished 4 Dec) · Fiverr **4 gigs live**.
+> **Progress at a glance (5 Dec 2026):** PortSwigger Web Security Academy **239 / 274** labs solved · SOCSimulator **510 XP** (5 / 5 free labs + 3 free operations, LVL03 Gatekeeper) · TryHackMe **48 rooms** completed (Level 7 Adept) · Advent of Cyber 2026 Days 1–4 solved 10/10, 8/8, 9/9 and 3/3 + "Blue" and "Bounty Hacker" rooms solved 100% · Hack The Box Academy **Level 14** · OverTheWire Bandit **28 / 34** levels · Cisco + IBM certified · Ezitech SOC Analyst internship (trial started 2 Dec, Task 1 accepted 100/100, Task 2 accepted 100/100, trial project finished 4 Dec) · Fiverr **4 gigs live**.
 
 ## About
 
@@ -32,10 +32,11 @@ I am a cyber security learner building practical, hands-on skills — and docume
 | Junior Cybersecurity Analyst Career Path | Completed | Nov 2026 |
 | Networking Basics | Completed | Nov 2026 |
 | Introduction to Cybersecurity | Completed | Sep 2026 |
+| Introduction to Splunk | Final Quiz **93%** (13/14) | Dec 2026 |
 
-**Currently enrolled (free, self-paced):** Linux Essentials, The Cybersecurity Landscape (Lesson 11 of 20). **Understanding Threats and Attacks — completed 28 Nov 2026, final quiz 100% (18/18); certificate pending gradebook sync.**
+**Currently enrolled (free, self-paced):** Linux Essentials, The Cybersecurity Landscape (Lesson 11 of 20), Cyber Threat Management, Data and Tools for Defense Analysts, Security Operations and the Defense Analyst, SOC Essentials: Introduction to Threat Hunting, SOC Essentials: Investigating with Splunk, The Art of Investigation. **Understanding Threats and Attacks — completed 28 Nov 2026, final quiz 100% (18/18); certificate pending gradebook sync.**
 
-**Also enrolled:** DigiSkills Batch 05 — **AIP301 (Artificial Intelligence for Professionals)** and **FRL101 (Freelancing)**; all 12 weeks of video topics complete (3 Dec 2026); quizzes/exercises not released by the LMS yet.
+**Also enrolled:** DigiSkills Batch 05 — **AIP301 (Artificial Intelligence for Professionals)** and **FRL101 (Freelancing)**; all 12 weeks of video topics complete (3 Dec 2026); quizzes/exercises not released by the LMS yet. **Saylor Academy** — CS406 Information Security (46h, free certificate) and CS260 Cryptography & Network Security (50h, free certificate), enrolled 5 Dec 2026. **Harvard CS50 Cybersecurity (edX, free audit)** — Assignments 0–4 + Final Project all submitted 5 Dec 2026; certificate pending grading (70%+ needed, up to 3 weeks).
 
 **Verify my badges:** [Credly wallet](https://www.credly.com/users/arbaz-ahmed-naveed/badges/credly)
 
@@ -198,11 +199,13 @@ Also in progress: Ezitech Cyber Security Internship — SOC Analyst track, 1 mon
 - [Exploiting a mass assignment vulnerability](labs/portswigger-api-testing-lab-04-mass-assignment.md)
 - [Exploiting server-side parameter pollution in a REST URL](labs/portswigger-api-testing-lab-05-parameter-pollution-rest-url.md)
 
-### TryHackMe — 46 rooms completed (Level 7 Adept, 0x7)
+### TryHackMe — 48 rooms completed (Level 7 Adept, 0x7)
 
 Profile: [tryhackme.com/p/arbazchuahan](https://tryhackme.com/p/arbazchuahan) — Top 15%, Silver league, Capability Score 34. Paths: Pre Security, SOC Level 1 in progress.
 
-**Advent of Cyber 2026:** Day 1 "Who's Home?" solved 10/10 on 2 Dec 2026 — [write-up](labs/tryhackme-advent-of-cyber-2026-day1-whos-home.md); Day 2 "Key Under the Mat" solved 8/8 on 3 Dec; Day 3 "Gone Phishing" solved 9/9 on 4 Dec (56 points). Day 4 in progress. Rooms stay open until 31 Dec 2026.
+**Advent of Cyber 2026:** Day 1 "Who's Home?" solved 10/10 on 2 Dec 2026 — [write-up](labs/tryhackme-advent-of-cyber-2026-day1-whos-home.md); Day 2 "Key Under the Mat" solved 8/8 on 3 Dec; Day 3 "Gone Phishing" solved 9/9 on 4 Dec (56 points); Day 4 "/home Alone" solved 3/3 on 4 Dec (8 points). Day 5 unlocks 5 Dec 21:00 PKT. Rooms stay open until 31 Dec 2026.
+
+**Bounty Hacker** (cowboyhacker) solved 100% on 5 Dec 2026 — [write-up](labs/tryhackme-bounty-hacker.md): FTP anonymous login, Hydra SSH brute force (lin / RedDr4gonSynd1cat3), sudo tar privilege escalation.
 
 See [`labs/tryhackme-progress-2026-11-24.md`](labs/tryhackme-progress-2026-11-24.md) for the room list.
 
