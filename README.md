@@ -4,7 +4,7 @@
 
 I am a cyber security learner building practical, hands-on skills — and documenting every lab in public. My focus is the **VAPT / SOC Analyst / Blue Team** path: web application security, networking, Linux, and defensive security.
 
-> **Progress at a glance (5 Dec 2026):** PortSwigger Web Security Academy **239 / 274** labs solved · SOCSimulator **510 XP** (5 / 5 free labs + 3 free operations, LVL03 Gatekeeper) · TryHackMe **48 rooms** completed (Level 7 Adept) · Advent of Cyber 2026 Days 1–4 solved 10/10, 8/8, 9/9 and 3/3 + "Blue" and "Bounty Hacker" rooms solved 100% · Hack The Box Academy **Level 14** · OverTheWire Bandit **28 / 34** levels · Cisco + IBM certified · Ezitech SOC Analyst internship (trial started 2 Dec, Task 1 accepted 100/100, Task 2 accepted 100/100, trial project finished 4 Dec) · Fiverr **4 gigs live**.
+> **Progress at a glance (5 Dec 2026):** PortSwigger Web Security Academy **239 / 274** labs solved · SOCSimulator **510 XP** (5 / 5 free labs + 3 free operations, LVL03 Gatekeeper) · TryHackMe **48 rooms** completed (Level 7 Adept) · Advent of Cyber 2026 Days 1–4 solved 10/10, 8/8, 9/9 and 3/3 + "Blue" and "Bounty Hacker" rooms solved 100% · Hack The Box Academy **Level 14 (10 / 413 modules)** · OverTheWire Bandit **28 / 34** levels · Cisco + IBM certified · Ezitech SOC Analyst internship (trial started 2 Dec, Task 1 accepted 100/100, Task 2 accepted 100/100, trial project finished 4 Dec) · Fiverr **4 gigs live**.
 
 ## About
 
@@ -34,9 +34,9 @@ I am a cyber security learner building practical, hands-on skills — and docume
 | Introduction to Cybersecurity | Completed | Sep 2026 |
 | Introduction to Splunk | Final Quiz **93%** (13/14) | Dec 2026 |
 
-**Currently enrolled (free, self-paced):** Linux Essentials, The Cybersecurity Landscape (Lesson 11 of 20), Cyber Threat Management, Data and Tools for Defense Analysts, Security Operations and the Defense Analyst, SOC Essentials: Introduction to Threat Hunting, SOC Essentials: Investigating with Splunk, The Art of Investigation. **Understanding Threats and Attacks — completed 28 Nov 2026, final quiz 100% (18/18); certificate pending gradebook sync.**
+**Currently enrolled (free, self-paced):** Linux Essentials, The Cybersecurity Landscape (Lesson 11 of 20), Cyber Threat Management (Module 1 quiz 100%, Module 2 quiz 100%, Module 3 quiz 90% — in progress, 5 Dec 2026), Data and Tools for Defense Analysts, Security Operations and the Defense Analyst, SOC Essentials: Introduction to Threat Hunting, SOC Essentials: Investigating with Splunk, The Art of Investigation. **Understanding Threats and Attacks — completed 28 Nov 2026, final quiz 100% (18/18); certificate pending gradebook sync.**
 
-**Also enrolled:** DigiSkills Batch 05 — **AIP301 (Artificial Intelligence for Professionals)** and **FRL101 (Freelancing)**; all 12 weeks of video topics complete (3 Dec 2026); quizzes/exercises not released by the LMS yet. **Saylor Academy** — CS406 Information Security (46h, free certificate) and CS260 Cryptography & Network Security (50h, free certificate), enrolled 5 Dec 2026. **Harvard CS50 Cybersecurity (edX, free audit)** — Assignments 0–4 + Final Project all submitted 5 Dec 2026; certificate pending grading (70%+ needed, up to 3 weeks).
+**Also enrolled:** DigiSkills Batch 05 — **AIP301 (Artificial Intelligence for Professionals)** and **FRL101 (Freelancing)**; all 12 weeks of video topics complete (3 Dec 2026); quizzes/exercises not released by the LMS yet. **Saylor Academy** — CS406 Information Security (46h, free certificate) **99% complete (5 Dec 2026): Units 1–9 assessments all 100%, proctored Final Exam pending (I take it myself)**; CS260 Cryptography & Network Security (50h, free certificate), enrolled 5 Dec 2026, lessons in progress. **freeCodeCamp** — Responsive Web Design + Python coursework 100% complete (5 Dec 2026); certification exams pending (my step). **Harvard CS50 Cybersecurity (edX, free audit)** — Assignments 0–4 + Final Project all submitted 5 Dec 2026; certificate pending grading (70%+ needed, up to 3 weeks).
 
 **Verify my badges:** [Credly wallet](https://www.credly.com/users/arbaz-ahmed-naveed/badges/credly)
 
@@ -223,9 +223,10 @@ Free SSH wargame (overthewire.org) — Linux command line and file handling. Lev
 
 - **Upwork — Project Catalog service (live):** [I will create a cybersecurity awareness guide and checklist — $10](https://www.upwork.com/services/product/writing-translation-i-will-create-a-cybersecurity-awareness-guide-and-checklist-2125590205713245071)
 - **Upwork profile:** [upwork.com/freelancers/~0178b512a0dd671156](https://www.upwork.com/freelancers/~0178b512a0dd671156)
-- **Fiverr portfolio:** [fiverr.com/users/saqigraphicdesg/portfolio](https://www.fiverr.com/users/saqigraphicdesg/portfolio) — 4 gigs live: cybersecurity awareness guide, WordPress Elementor websites, WordPress business site, social media design ([newest gig](http://www.fiverr.com/s/43b78rl))
+- **Fiverr portfolio:** [fiverr.com/users/saqigraphicdesg/portfolio](https://www.fiverr.com/users/saqigraphicdesg/portfolio) — 4 gigs live (0 orders yet): cybersecurity awareness guide, WordPress Elementor websites, WordPress business site, social media design ([newest gig](http://www.fiverr.com/s/43b78rl))
 - **Freelancer.com:** [freelancer.com/u/cyberwitharbaz](https://www.freelancer.com/u/cyberwitharbaz)
 - **PeoplePerHour:** profile live (free plan)
+- **Markaz Arbaz Store:** VIP online store with 122 products (rebuilt 5 Dec 2026) — [Arbaz Store](https://muse.ai/s/arbaz-store-sxw6xjxafxqrkmxw/b1dpfjG4tzpsziJG61s3GZsd4OVba4_NErVuEhaA8Vg)
 
 I offer cybersecurity awareness guides and checklists, and basic website vulnerability checks **in authorised test environments only**.
 
@@ -234,7 +235,7 @@ I offer cybersecurity awareness guides and checklists, and basic website vulnera
 Cyber security awareness videos in Urdu — scams, OTP fraud, deepfakes, session hijacking, mobile security.
 
 - **YouTube:** [youtube.com/@cybersafearbaz](https://youtube.com/@cybersafearbaz)
-- **LinkedIn:** [linkedin.com/in/arbaz-ahmed-naveed-533699381](https://www.linkedin.com/in/arbaz-ahmed-naveed-533699381)
+- **LinkedIn:** [linkedin.com/in/arbaz-ahmed-naveed-533699381](https://www.linkedin.com/in/arbaz-ahmed-naveed-533699381) — 11 certifications, 42 skills (5 Dec 2026)
 
 ## Education
 
