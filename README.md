@@ -4,7 +4,7 @@
 
 I am a cyber security learner building practical, hands-on skills — and documenting every lab in public. My focus is the **VAPT / SOC Analyst / Blue Team** path: web application security, networking, Linux, and defensive security.
 
-> **Progress at a glance (6 Dec 2026):** PortSwigger Web Security Academy **239 / 274** labs solved · SOCSimulator **510 XP** (5 / 5 free labs + 3 free operations, LVL03 Gatekeeper) · TryHackMe **48 rooms** completed (Level 7 Adept) · Advent of Cyber 2026 Days 1–5 complete (Day 5 "Open House" 100%, 24 points, 5-day streak) + "Blue" and "Bounty Hacker" rooms solved 100% · Hack The Box Academy **Level 14 (10 / 413 modules)** · OverTheWire Bandit **28 / 34** levels · Cisco + IBM certified · Saylor CS260 + EC-Council CodeRed certificates earned · Ezitech SOC Analyst internship (trial started 2 Dec, all 3 tasks accepted 100/100, trial project finished 4 Dec) · Fiverr **4 gigs live**.
+> **Progress at a glance (6 Dec 2026):** PortSwigger Web Security Academy **239 / 274** labs solved · SOCSimulator **510 XP** (5 / 5 free labs + 3 free operations, LVL03 Gatekeeper) · TryHackMe **48 rooms** completed (Level 7 Adept) · Advent of Cyber 2026 Days 1–6 complete (Day 6 "hLLM Alone" 100%, 48 points, flag THM{lighthouse_secured!}, 6 of 24 rooms, 5-day streak, 618 points total) + "Blue" and "Bounty Hacker" rooms solved 100% · Hack The Box Academy **Level 14 (10 / 413 modules)** · OverTheWire Bandit **28 / 34** levels · Cisco NetAcad **12 courses completed** · EC-Council CodeRed **7 / 15 labs and 7 / 15 CTFs** · Cisco + IBM certified · Saylor CS260 + EC-Council CodeRed certificates earned · Ezitech SOC Analyst internship (trial started 2 Dec, all 3 tasks accepted 100/100, trial project finished 4 Dec) · CodeAlpha Cyber Security Internship selected (10 Dec 2026 – 10 Jan 2027) · EDWartens Cybersecurity Internship enrolled (Intern ID WL-INT-2026-03307) · Jobs applied 6 Dec: Bykea + Rozee x3 · Fiverr **4 gigs live**.
 
 ## About
 
@@ -34,10 +34,14 @@ I am a cyber security learner building practical, hands-on skills — and docume
 | Introduction to Cybersecurity | Completed | Sep 2026 |
 | Introduction to Splunk | Final Quiz **93%** (13/14) | Dec 2026 |
 | Cyber Threat Management | Final Exam **93%**, overall 89.67% — certificate CLAIMED 6 Dec 2026, Credential ID c7f98eb2-654e-4029-8db3-26d2eeff9292 | Dec 2026 |
+| Data and Tools for Defense Analysts | Completed — Final Quiz **100%** (no certificate/badge issued for this course) | Dec 2026 |
+| Security Operations and the Defense Analyst | Completed — Final Quiz **100%** (certificate/badge not issued yet) | Dec 2026 |
+| SOC Essentials: Introduction to Threat Hunting | Completed — Final Quiz **100%** (certificate/badge not issued yet) | Dec 2026 |
+| SOC Essentials: Investigating with Splunk | Completed — Final Quiz **100%** (certificate/badge not issued yet) | Dec 2026 |
 
-**Currently enrolled (free, self-paced):** Linux Essentials, The Cybersecurity Landscape (Lesson 11 of 20), Cyber Threat Management — COMPLETE 5 Dec 2026 (Final Exam 93/100, overall 89.67%; certificate CLAIMED 6 Dec 2026, Credential ID c7f98eb2-654e-4029-8db3-26d2eeff9292), Data and Tools for Defense Analysts, Security Operations and the Defense Analyst, SOC Essentials: Introduction to Threat Hunting, SOC Essentials: Investigating with Splunk, The Art of Investigation. **Understanding Threats and Attacks — completed 28 Nov 2026, final quiz 100% (18/18); certificate pending gradebook sync.**
+**Currently enrolled (free, self-paced):** Linux Essentials, The Cybersecurity Landscape (Lesson 11 of 20), The Art of Investigation. **Completed 6 Dec 2026:** Data and Tools for Defense Analysts (Final Quiz 100%), Security Operations and the Defense Analyst (Final Quiz 100%), SOC Essentials: Introduction to Threat Hunting (Final Quiz 100%), SOC Essentials: Investigating with Splunk (Final Quiz 100%) — no certificate/badge issued for these yet. **Understanding Threats and Attacks — completed 28 Nov 2026, final quiz 100% (18/18); certificate pending gradebook sync.**
 
-**Also enrolled:** DigiSkills Batch 05 — **AIP301 (Artificial Intelligence for Professionals)** and **FRL101 (Freelancing)**; all 12 weeks of video topics complete (3 Dec 2026); quizzes/exercises not released by the LMS yet. **Saylor Academy** — CS406 Information Security (46h, free certificate) **99% complete (5 Dec 2026): Units 1–9 assessments all 100%, proctored Final Exam pending (I take it myself)**; CS260 Cryptography & Network Security (50h, free certificate) — CERTIFICATE EARNED 5 Dec 2026 (Introduction to Cryptography and Network Security, Certificate ID 3404279845AN, final exam 92.5%). **freeCodeCamp** — Responsive Web Design + Python coursework 100% complete (5 Dec 2026); certification exams pending (my step). **Harvard CS50 Cybersecurity (edX, free audit)** — Assignments 0–4 + Final Project all submitted 5 Dec 2026; certificate pending grading (70%+ needed, up to 3 weeks). **EC-Council CodeRed (free entitlements)** — "Make In-house Hacking and Pentesting Lab" certificate earned (Certificate of Achievement No. 548457, issued 5 Dec 2026); free practice labs + CTFs in progress — rounds 1–5 done 6 Dec 2026: **5/15 labs and 5/15 CTFs complete**, including CTF "Oscar" passed 100/100. **CodeAlpha Cyber Security internship** — application submitted 6 Dec 2026; offer letter awaited.
+**Also enrolled:** DigiSkills Batch 05 — **AIP301 (Artificial Intelligence for Professionals)** and **FRL101 (Freelancing)**; all 12 weeks of video topics complete (3 Dec 2026); quizzes/exercises not released by the LMS yet. **Saylor Academy** — CS406 Information Security (46h, free certificate) **99% complete (5 Dec 2026): Units 1–9 assessments all 100%, proctored Final Exam pending (I take it myself)**; CS260 Cryptography & Network Security (50h, free certificate) — CERTIFICATE EARNED 5 Dec 2026 (Introduction to Cryptography and Network Security, Certificate ID 3404279845AN, final exam 92.5%). **freeCodeCamp** — Responsive Web Design + Python coursework 100% complete (5 Dec 2026); certification exams pending (my step). **Harvard CS50 Cybersecurity (edX, free audit)** — Assignments 0–4 + Final Project all submitted 5 Dec 2026; certificate pending grading (70%+ needed, up to 3 weeks). **EC-Council CodeRed (free entitlements)** — "Make In-house Hacking and Pentesting Lab" certificate earned (Certificate of Achievement No. 548457, issued 5 Dec 2026); free practice labs + CTFs in progress — **7/15 labs and 7/15 CTFs complete** as of 6 Dec 2026, latest Lab "Advanced AI Red Teaming with PyRIT", latest CTF "Library" passed 100/100 (Certificate No. 527, 1 CPE, 6 Dec 2026). ChromeCracker CTF blocked (Chrome blocks the Mimikatz download) — not complete. **CodeAlpha Cyber Security Internship** — SELECTED 6 Dec 2026, 10 Dec 2026 – 10 Jan 2027. **EDWartens Cybersecurity (IT and OT) Internship (Virtual)** — enrolled 6 Dec 2026, Intern ID WL-INT-2026-03307, 6 Dec 2026 – 2 Jan 2027 (free virtual internship, online training, not employment, no stipend).
 
 **Verify my badges:** [Credly wallet](https://www.credly.com/users/arbaz-ahmed-naveed/badges/credly)
 
@@ -45,6 +49,7 @@ I am a cyber security learner building practical, hands-on skills — and docume
 
 - **Cybersecurity Fundamentals** — IBM SkillsBuild, credential issued 28 Nov 2026
 - **Make In-house Hacking and Pentesting Lab** — EC-Council CodeRed, Certificate of Achievement No. 548457, issued 5 Dec 2026
+- **Library CTF** — EC-Council CodeRed, Certificate of Achievement No. 527, 1 CPE, 6 Dec 2026
 - **Content Marketing Certification** — HubSpot Academy, exam 50/60, Dec 2026 – Jan 2029
 - **Cyber Security Fundamentals** — Mind Luster (2026)
 - **Professional Ethical Hacking** — Alison, 84% (30 Jun 2026)
@@ -205,7 +210,7 @@ Also in progress: Ezitech Cyber Security Internship — SOC Analyst track, 1 mon
 
 Profile: [tryhackme.com/p/arbazchuahan](https://tryhackme.com/p/arbazchuahan) — Top 15%, Silver league, Capability Score 34. Paths: Pre Security, SOC Level 1 in progress.
 
-**Advent of Cyber 2026:** Day 1 "Who's Home?" solved 10/10 on 2 Dec 2026 — [write-up](labs/tryhackme-advent-of-cyber-2026-day1-whos-home.md); Day 2 "Key Under the Mat" solved 8/8 on 3 Dec; Day 3 "Gone Phishing" solved 9/9 on 4 Dec (56 points); Day 4 "/home Alone" solved 3/3 on 4 Dec (8 points); Day 5 "Open House" solved 100% on 6 Dec (24 points, 5-day streak) — [write-up](labs/tryhackme-advent-of-cyber-2026-day5-open-house.md). Rooms stay open until 31 Dec 2026.
+**Advent of Cyber 2026:** Day 1 "Who's Home?" solved 10/10 on 2 Dec 2026 — [write-up](labs/tryhackme-advent-of-cyber-2026-day1-whos-home.md); Day 2 "Key Under the Mat" solved 8/8 on 3 Dec; Day 3 "Gone Phishing" solved 9/9 on 4 Dec (56 points); Day 4 "/home Alone" solved 3/3 on 4 Dec (8 points); Day 5 "Open House" solved 100% on 6 Dec (24 points, 5-day streak) — [write-up](labs/tryhackme-advent-of-cyber-2026-day5-open-house.md); Day 6 "hLLM Alone" solved 100% on 6 Dec (48 points, flag THM{lighthouse_secured!}) — [write-up](labs/tryhackme-advent-of-cyber-2026-day6-hllm-alone.md). 6 of 24 rooms done, 5-day streak, 618 points total. Rooms stay open until 31 Dec 2026.
 
 **Bounty Hacker** (cowboyhacker) solved 100% on 5 Dec 2026 — [write-up](labs/tryhackme-bounty-hacker.md): FTP anonymous login, Hydra SSH brute force (lin / RedDr4gonSynd1cat3), sudo tar privilege escalation.
 
@@ -236,8 +241,17 @@ I offer cybersecurity awareness guides and checklists, and basic website vulnera
 
 - **Data Entry Operator, Power Tech Solutions (Rozee)** — application SUBMITTED 5 Dec 2026 (Expected Salary Rs 35,000; no reference number shown)
 - **AI-Assisted SQA & Security Testing Intern, Q-Solutions (Karachi, PKR 20,000/month stipend)** — applied by email 6 Dec 2026 (CV sent to jobs@q-sols.com; the careers-page form's security check would not load)
-- **Computer Operator (Matrix Plastic Industries), FedEx–DHL Tracking & ERP Data Entry Operator, and Technical Assistant (Auto Telematics) — Rozee** — applications in progress 6 Dec 2026
+- **Computer Operator, Matrix Plastic Industries (Rozee)** — application SUBMITTED 6 Dec 2026 (Expected Salary Rs 40,000; listed in My Applications; no reference number shown)
+- **FedEx–DHL Tracking & ERP Data Entry Operator, SEO Agency (Rozee)** — application SUBMITTED 6 Dec 2026 (Expected Salary Rs 45,000; Thank You confirmation shown, then redirected to BeBee page)
+- **Technical Assistant, Auto Telematics (Rozee)** — application SUBMITTED 6 Dec 2026 (Expected Salary Rs 35,000; Thank You confirmation shown)
+- **Technical Web Growth Engineer, Bykea (via Taraki)** — application SUBMITTED 6 Dec 2026 (confirmation email received; no reference number shown)
 - **Junior Executive (Data Entry Operator), NADRA** — BLOCKED on age: maximum 25 years, I am 25 years 5 months — no submission made (last date 6 Dec 2026)
+
+## Internships
+
+- **CodeAlpha Cyber Security Internship** — SELECTED 6 Dec 2026; 10 Dec 2026 – 10 Jan 2027 (free virtual internship)
+- **EDWartens Cybersecurity (IT and OT) Internship (Virtual)** — enrolled 6 Dec 2026, Intern ID WL-INT-2026-03307; 6 Dec 2026 – 2 Jan 2027 (free virtual internship, online training, not employment, no stipend)
+- **Ezitech SOC Analyst Internship** — trial started 2 Dec 2026; all 3 trial tasks accepted 100/100, trial project finished 4 Dec 2026; trial ends 9 Dec 2026
 
 ## Content — Cyber Safety with Arbaz
 
