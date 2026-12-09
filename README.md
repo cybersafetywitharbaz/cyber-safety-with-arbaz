@@ -4,7 +4,7 @@
 
 I am a cyber security learner building practical, hands-on skills — and documenting every lab in public. My focus is the **VAPT / SOC Analyst / Blue Team** path: web application security, networking, Linux, and defensive security.
 
-> **Progress at a glance (9 Dec 2026):** PortSwigger Web Security Academy **243 / 274** labs solved · SOCSimulator **985 XP** (20 operations, LVL03 Gatekeeper, 15 XP to Watchman) · TryHackMe **54 rooms** completed (Level 45) · Advent of Cyber 2026 Days 1–7 complete (Day 7 "Home (Page) Alone" 100%, 7/7, 48 points, 6-day streak, 7 of 24 rooms) + Day 8 half done (3/6) + "Blue" and "Bounty Hacker" rooms solved 100% + Threat Intelligence Tools 100% + Passive Reconnaissance 100% · Hack The Box Academy **Level 14 (10 / 413 modules)** · OverTheWire Bandit **28 / 34** levels · Cisco NetAcad **14 courses completed** (latest: Digital Safety and Security Awareness, certificate + Credly badge claimed 7 Dec 2026) · EC-Council CodeRed **7 / 15 labs and 7 / 15 CTFs** · Cisco + IBM certified · Saylor CS260 + EC-Council CodeRed certificates earned · Ezitech SOC Analyst internship (trial 2–9 Dec, all 3 tasks accepted 100/100, trial ended 9 Dec, continuation pending mentor's reply) · CodeAlpha Cyber Security Internship selected (10 Dec 2026 – 10 Jan 2027), 3 tasks built and tested (Network Sniffer, Phishing Awareness Training, Secure Coding Review) · EDWartens Cybersecurity Internship (Intern ID WL-INT-2026-03307), Weeks 1–4 complete (97%) · LinkedIn **19 certifications** · Harvard CS50 Cybersecurity Final Project scored 0/10 (Heartbleed video too old) — replacement Bybit-hack video built + uploaded Unlisted 8 Dec, resubmission NOT confirmed yet · Jobs applied 6 Dec: Bykea + Rozee x3 · Fiverr **4 gigs live**.
+> **Progress at a glance (9 Dec 2026):** PortSwigger Web Security Academy **243 / 274** labs solved · SOCSimulator **985 XP** (20 operations, LVL03 Gatekeeper, 15 XP to Watchman) · TryHackMe **55 rooms** completed (Level 45) · Advent of Cyber 2026 Days 1–7 complete (Day 7 "Home (Page) Alone" 100%, 7/7, 48 points, 6-day streak, 7 of 24 rooms) + Day 8 half done (3/6) + "Blue" and "Bounty Hacker" rooms solved 100% + Threat Intelligence Tools 100% + Passive Reconnaissance 100% · Hack The Box Academy **Level 14 (10 / 413 modules)** · OverTheWire Bandit **34 / 34** levels · Cisco NetAcad **14 courses completed** (latest: Digital Safety and Security Awareness, certificate + Credly badge claimed 7 Dec 2026) · EC-Council CodeRed **7 / 15 labs and 7 / 15 CTFs** · Cisco + IBM certified · Saylor CS260 + EC-Council CodeRed certificates earned · Ezitech SOC Analyst internship (trial 2–9 Dec, all 3 tasks accepted 100/100, trial ended 9 Dec, continuation pending mentor's reply) · CodeAlpha Cyber Security Internship selected (10 Dec 2026 – 10 Jan 2027), 3 tasks built and tested (Network Sniffer, Phishing Awareness Training, Secure Coding Review) · EDWartens Cybersecurity Internship (Intern ID WL-INT-2026-03307), Weeks 1–4 complete (97%) · LinkedIn **19 certifications** · Harvard CS50 Cybersecurity Final Project scored 0/10 (Heartbleed video too old) — replacement Bybit-hack video built + uploaded Unlisted 8 Dec, resubmission NOT confirmed yet · Jobs applied 6 Dec: Bykea + Rozee x3 · Fiverr **4 gigs live**.
 
 ## About
 
@@ -209,7 +209,7 @@ Also in progress: Ezitech Cyber Security Internship — SOC Analyst track, 1 mon
 - [Exploiting a mass assignment vulnerability](labs/portswigger-api-testing-lab-04-mass-assignment.md)
 - [Exploiting server-side parameter pollution in a REST URL](labs/portswigger-api-testing-lab-05-parameter-pollution-rest-url.md)
 
-### TryHackMe — 54 rooms completed (Level 45)
+### TryHackMe — 55 rooms completed (Level 45)
 
 Profile: [tryhackme.com/p/arbazchuahan](https://tryhackme.com/p/arbazchuahan) — Top 15%, Silver league, Capability Score 34. Paths: Pre Security, SOC Level 1 in progress.
 
@@ -227,9 +227,9 @@ Profile: [@cybersafetywitharbaz](https://profile.hackthebox.com/profile/019d69b3
 
 See [`labs/hackthebox-academy-progress-2026-11-24.md`](labs/hackthebox-academy-progress-2026-11-24.md) for full progress.
 
-### OverTheWire Bandit — 28 / 34 levels (Linux wargame)
+### OverTheWire Bandit — 34 / 34 levels (Linux wargame)
 
-Free SSH wargame (overthewire.org) — Linux command line and file handling. Levels 0–27 solved with write-ups in [`labs/`](https://github.com/cybersafetywitharbaz/cyber-safety-with-arbaz/tree/main/labs) (`overthewire-bandit-level-0.md` to `overthewire-bandit-level-27.md`).
+Free SSH wargame (overthewire.org) — Linux command line and file handling. Levels 0–33 solved — Bandit complete. Write-ups for levels 0–27 are in [`labs/`](https://github.com/cybersafetywitharbaz/cyber-safety-with-arbaz/tree/main/labs) (`overthewire-bandit-level-0.md` to `overthewire-bandit-level-27.md`); write-ups for levels 28–33 to follow.
 
 ## Freelancing
 
