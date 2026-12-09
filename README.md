@@ -4,7 +4,7 @@
 
 I am a cyber security learner building practical, hands-on skills — and documenting every lab in public. My focus is the **VAPT / SOC Analyst / Blue Team** path: web application security, networking, Linux, and defensive security.
 
-> **Progress at a glance (7 Dec 2026):** PortSwigger Web Security Academy **239 / 274** labs solved · SOCSimulator **510 XP** (5 / 5 free labs + 3 free operations, LVL03 Gatekeeper) · TryHackMe **48 rooms** completed (Level 7 Adept) · Advent of Cyber 2026 Days 1–7 complete (Day 7 "Home (Page) Alone" 100%, 7/7, 48 points, 6-day streak, 7 of 24 rooms) + "Blue" and "Bounty Hacker" rooms solved 100% · Hack The Box Academy **Level 14 (10 / 413 modules)** · OverTheWire Bandit **28 / 34** levels · Cisco NetAcad **13 courses completed** (latest: The Art of Investigation, Final Quiz 92%, 7 Dec 2026) · EC-Council CodeRed **7 / 15 labs and 7 / 15 CTFs** · Cisco + IBM certified · Saylor CS260 + EC-Council CodeRed certificates earned · Ezitech SOC Analyst internship (trial started 2 Dec, all 3 tasks accepted 100/100, trial project finished 4 Dec, trial ends 9 Dec) · CodeAlpha Cyber Security Internship selected (10 Dec 2026 – 10 Jan 2027), 3 tasks built and tested (Network Sniffer, Phishing Awareness Training, Secure Coding Review) · EDWartens Cybersecurity Internship enrolled (Intern ID WL-INT-2026-03307), Week 1 complete (24%) · Jobs applied 6 Dec: Bykea + Rozee x3 · Fiverr **4 gigs live**.
+> **Progress at a glance (9 Dec 2026):** PortSwigger Web Security Academy **243 / 274** labs solved · SOCSimulator **985 XP** (20 operations, LVL03 Gatekeeper, 15 XP to Watchman) · TryHackMe **50 rooms** completed (Level 7 Adept) · Advent of Cyber 2026 Days 1–7 complete (Day 7 "Home (Page) Alone" 100%, 7/7, 48 points, 6-day streak, 7 of 24 rooms) + Day 8 half done (3/6) + "Blue" and "Bounty Hacker" rooms solved 100% + Threat Intelligence Tools 100% + Passive Reconnaissance 100% · Hack The Box Academy **Level 14 (10 / 413 modules)** · OverTheWire Bandit **28 / 34** levels · Cisco NetAcad **14 courses completed** (latest: Digital Safety and Security Awareness, certificate + Credly badge claimed 7 Dec 2026) · EC-Council CodeRed **7 / 15 labs and 7 / 15 CTFs** · Cisco + IBM certified · Saylor CS260 + EC-Council CodeRed certificates earned · Ezitech SOC Analyst internship (trial 2–9 Dec, all 3 tasks accepted 100/100, trial ended 9 Dec, continuation pending mentor's reply) · CodeAlpha Cyber Security Internship selected (10 Dec 2026 – 10 Jan 2027), 3 tasks built and tested (Network Sniffer, Phishing Awareness Training, Secure Coding Review) · EDWartens Cybersecurity Internship (Intern ID WL-INT-2026-03307), Weeks 1–4 complete (97%) · LinkedIn **19 certifications** · Harvard CS50 Cybersecurity Final Project scored 0/10 (Heartbleed video too old) — replacement Bybit-hack video built + uploaded Unlisted 8 Dec, resubmission NOT confirmed yet · Jobs applied 6 Dec: Bykea + Rozee x3 · Fiverr **4 gigs live**.
 
 ## About
 
@@ -38,10 +38,11 @@ I am a cyber security learner building practical, hands-on skills — and docume
 | Security Operations and the Defense Analyst | Completed — Final Quiz **100%** (certificate/badge not issued yet) | Dec 2026 |
 | SOC Essentials: Introduction to Threat Hunting | Completed — Final Quiz **100%** (certificate/badge not issued yet) | Dec 2026 |
 | SOC Essentials: Investigating with Splunk | Completed — Final Quiz **100%** (certificate/badge not issued yet) | Dec 2026 |
+| Digital Safety and Security Awareness | Completed — certificate + Credly badge CLAIMED 7 Dec 2026, Credential ID 55f42358-fdb2-482a-9745-7b270b97413c | Dec 2026 |
 
-**Currently enrolled (free, self-paced):** Linux Essentials, The Cybersecurity Landscape (Lesson 11 of 20). **Completed 7 Dec 2026:** The Art of Investigation (Final Quiz **92%**, passed; no certificate/badge issued yet). **Completed 6 Dec 2026:** Data and Tools for Defense Analysts (Final Quiz 100%), Security Operations and the Defense Analyst (Final Quiz 100%), SOC Essentials: Introduction to Threat Hunting (Final Quiz 100%), SOC Essentials: Investigating with Splunk (Final Quiz 100%) — no certificate/badge issued for these yet. **Understanding Threats and Attacks — completed 28 Nov 2026, final quiz 100% (18/18); certificate pending gradebook sync.**
+**Currently enrolled (free, self-paced):** Linux Essentials, The Cybersecurity Landscape (Lesson 11 of 20). **Completed 7 Dec 2026:** The Art of Investigation (Final Quiz **92%**, passed; no certificate/badge issued yet) and Digital Safety and Security Awareness (certificate + Credly badge claimed). **Completed 6 Dec 2026:** Data and Tools for Defense Analysts (Final Quiz 100%), Security Operations and the Defense Analyst (Final Quiz 100%), SOC Essentials: Introduction to Threat Hunting (Final Quiz 100%), SOC Essentials: Investigating with Splunk (Final Quiz 100%) — no certificate/badge issued for these yet. **Understanding Threats and Attacks — completed 28 Nov 2026, final quiz 100% (18/18); certificate pending gradebook sync.**
 
-**Also enrolled:** DigiSkills Batch 05 — **AIP301 (Artificial Intelligence for Professionals)** and **FRL101 (Freelancing)**; all 12 weeks of video topics complete (3 Dec 2026); quizzes/exercises not released by the LMS yet. **Saylor Academy** — CS406 Information Security (46h, free certificate) **99% complete (5 Dec 2026): Units 1–9 assessments all 100%, proctored Final Exam pending (I take it myself)**; CS260 Cryptography & Network Security (50h, free certificate) — CERTIFICATE EARNED 5 Dec 2026 (Introduction to Cryptography and Network Security, Certificate ID 3404279845AN, final exam 92.5%). **freeCodeCamp** — Responsive Web Design + Python coursework 100% complete (5 Dec 2026); certification exams pending (my step). **Harvard CS50 Cybersecurity (edX, free audit)** — Assignments 0–4 + Final Project all submitted 5 Dec 2026; certificate pending grading (70%+ needed, up to 3 weeks). **EC-Council CodeRed (free entitlements)** — "Make In-house Hacking and Pentesting Lab" certificate earned (Certificate of Achievement No. 548457, issued 5 Dec 2026); free practice labs + CTFs in progress — **7/15 labs and 7/15 CTFs complete** as of 6 Dec 2026, latest Lab "Advanced AI Red Teaming with PyRIT", latest CTF "Library" passed 100/100 (Certificate No. 527, 1 CPE, 6 Dec 2026). ChromeCracker CTF blocked (Chrome blocks the Mimikatz download) — not complete. **CodeAlpha Cyber Security Internship** — SELECTED 6 Dec 2026, 10 Dec 2026 – 10 Jan 2027. 3 tasks built and tested 6 Dec 2026 (Basic Network Sniffer, Phishing Awareness Training, Secure Coding Review); GitHub repos + submission via form from 10 Dec 2026. **EDWartens Cybersecurity (IT and OT) Internship (Virtual)** — enrolled 6 Dec 2026, Intern ID WL-INT-2026-03307, 6 Dec 2026 – 2 Jan 2027 (free virtual internship, online training, not employment, no stipend). Week 1 complete 6 Dec 2026 (24%).
+**Also enrolled:** DigiSkills Batch 05 — **AIP301 (Artificial Intelligence for Professionals)** and **FRL101 (Freelancing)**; all 12 weeks of video topics complete (3 Dec 2026); quizzes/exercises not released by the LMS yet. **Saylor Academy** — CS406 Information Security (46h, free certificate) **99% complete (5 Dec 2026): Units 1–9 assessments all 100%, proctored Final Exam pending (I take it myself)**; CS260 Cryptography & Network Security (50h, free certificate) — CERTIFICATE EARNED 5 Dec 2026 (Introduction to Cryptography and Network Security, Certificate ID 3404279845AN, final exam 92.5%). **freeCodeCamp** — Responsive Web Design + Python coursework 100% complete (5 Dec 2026); certification exams pending (my step). **Harvard CS50 Cybersecurity (edX, free audit)** — Assignments 0–4 passed (10, 10, 9, 10, 10); Final Project scored 0/10 (Heartbleed video, 2014 incident — too old for the "recent incident" rule). Replacement Bybit-hack video (21 Feb 2025) built + uploaded Unlisted 8 Dec 2026; resubmission form filled, confirmation NOT yet received — certificate blocked until the final project passes at 70%+. **EC-Council CodeRed (free entitlements)** — "Make In-house Hacking and Pentesting Lab" certificate earned (Certificate of Achievement No. 548457, issued 5 Dec 2026); free practice labs + CTFs in progress — **7/15 labs and 7/15 CTFs complete** as of 6 Dec 2026, latest Lab "Advanced AI Red Teaming with PyRIT", latest CTF "Library" passed 100/100 (Certificate No. 527, 1 CPE, 6 Dec 2026). ChromeCracker CTF blocked (Chrome blocks the Mimikatz download) — not complete. **CodeAlpha Cyber Security Internship** — SELECTED 6 Dec 2026, 10 Dec 2026 – 10 Jan 2027. 3 tasks built and tested 6 Dec 2026 (Basic Network Sniffer, Phishing Awareness Training, Secure Coding Review); GitHub repos + submission via form from 10 Dec 2026. **EDWartens Cybersecurity (IT and OT) Internship (Virtual)** — enrolled 6 Dec 2026, Intern ID WL-INT-2026-03307, 6 Dec 2026 – 2 Jan 2027 (free virtual internship, online training, not employment, no stipend). Weeks 1–4 complete 8 Dec 2026 (97%).
 
 **Verify my badges:** [Credly wallet](https://www.credly.com/users/arbaz-ahmed-naveed/badges/credly)
 
@@ -51,7 +52,9 @@ I am a cyber security learner building practical, hands-on skills — and docume
 - **Make In-house Hacking and Pentesting Lab** — EC-Council CodeRed, Certificate of Achievement No. 548457, issued 5 Dec 2026
 - **Library CTF** — EC-Council CodeRed, Certificate of Achievement No. 527, 1 CPE, 6 Dec 2026
 - **Content Marketing Certification** — HubSpot Academy, exam 50/60, Dec 2026 – Jan 2029
-- **Cyber Security Fundamentals** — Mind Luster (2026)
+- **Digital Safety and Security Awareness** — Cisco Networking Academy, certificate + Credly badge claimed 7 Dec 2026, Credential ID 55f42358-fdb2-482a-9745-7b270b97413c
+- **Penetration Testing Certification** — Science of Apps, passed 25/25 (100%, "PASSED WITH DISTINCTION"), 7 Dec 2026, Credential ID SOA-PENE-L5RN-UJQL
+- **Cybersecurity and cyber attacks for CPA exam** — Mindluster, certificate claimed 8 Dec 2026, Certificate No. a16fe073
 - **Professional Ethical Hacking** — Alison, 84% (30 Jun 2026)
 - **Graphic Designing** — Danish Academy (Nov 2021 – Feb 2022)
 
@@ -67,10 +70,10 @@ Write-up count = files present in [`labs/`](https://github.com/cybersafetywithar
 |---|---|
 | SQL Injection | 15/18 |
 | Cross-Site Scripting (XSS) | 29/30 |
-| Authentication | 6/14 |
+| Authentication | 7/14 |
 | Path Traversal | 5/6 |
 | Business Logic | 12/12 — topic complete |
-| Information Disclosure | 4/5 |
+| Information Disclosure | 5/5 — topic complete |
 | Access Control | 13/13 — topic complete |
 | CSRF | 11/11 — topic complete |
 | SSRF | 5/7 |
@@ -82,9 +85,9 @@ Write-up count = files present in [`labs/`](https://github.com/cybersafetywithar
 | OAuth | 6/6 — topic complete |
 | HTTP Host Header | 7/7 — topic complete |
 | WebSockets | 3/3 — topic complete |
-| Web Cache Poisoning | 12/13 |
+| Web Cache Poisoning | 13/13 — topic complete |
 | Web Cache Deception | 5/5 — topic complete |
-| Insecure Deserialization | 5/10 |
+| Insecure Deserialization | 6/10 |
 | Clickjacking | 5/5 — topic complete |
 | CORS | 2/3 |
 | DOM-based | 6/7 |
@@ -98,9 +101,9 @@ Write-up count = files present in [`labs/`](https://github.com/cybersafetywithar
 | Web LLM Attacks | 8/8 — topic complete |
 | MCP Server Vulnerabilities | 6/6 — topic complete |
 
-**Total: 239 / 274 labs solved.** Full running log: [`labs/portswigger-labs-progress.md`](labs/portswigger-labs-progress.md).
+**Total: 243 / 274 labs solved.** Full running log: [`labs/portswigger-labs-progress.md`](labs/portswigger-labs-progress.md).
 
-### SOCSimulator — 5 / 5 free labs + 3 free operations solved (510 XP total)
+### SOCSimulator — 20 operations solved (985 XP total)
 
 Real-machine SOC investigation labs (free tier), each solved end to end with a full write-up:
 
@@ -116,20 +119,20 @@ Free operations solved (3 Dec 2026, +125 XP):
 - [Poster with a Poisoned QR](labs/socsimulator-poster-poisoned-qr.md) — Intermediate, 10/10 tasks, +50 XP: Google sign-in relay kit via email + poster QR — attacker-enrolled passkey survived the password reset
 - [Call This Number](labs/socsimulator-call-this-number.md) — Walkthrough, Easy, 6/6 tasks, +25 XP: debt-relief vishing — 9 mailboxes, 1412s call, earnings statement mailed out
 
-Total XP 510, LVL03 Gatekeeper, leaderboard #91 overall, #7 this week.
+Total XP 985, LVL03 Gatekeeper (15 XP to LVL04 Watchman), leaderboard #41 overall, #1 this week.
 
-All 5 free labs complete. Next free batch: 8 Dec 2026 (2 free operations: MSSQL Brute Force, PrintNightmare).
+More free operations solved 8 Dec 2026 (+125 XP): "The Assistant That Said Paste This: ClickFix Through a Fake AI Assistant" (10/10 tasks, +50 XP), "MSP360 and ScreenConnect: Phishing Installer to Dual-RMM Persistence" (6/6 tasks, +50 XP), "TerminalFix: Steganographic PNG Payload to a Python Reverse Tunnel" (4/4 tasks, +25 XP). Daily challenge "First Pass Tuesday" 2/2 done. The other 6 New operations are PRO-locked.
 
 Also in progress: Ezitech Cyber Security Internship — SOC Analyst track, 1 month (trial started 2 Dec 2026, Intern ID ETI-40704, trial until 9 Dec). Task 1 "Generate and Analyze Sample API Logs" (Falcons Sports Club API, due 4 Dec) — ACCEPTED 3 Dec with 100/100; scripts in [`labs/ezitech-task1/`](labs/ezitech-task1/) (500 log entries, 3 attacker IPs flagged). Task 2 "Create Sigma Rule for API Abuse Detection" (due 5 Dec) — ACCEPTED 4 Dec with 100/100; rule + validation in [`labs/ezitech-task2/`](labs/ezitech-task2/). Task 3 "Build Triage Report and False Positive Analysis" (due 6 Dec) — ACCEPTED 6 Dec with 100/100; trial project finished 4 Dec (Ezitech email) — all tasks complete; notebook + report in [`labs/ezitech-task3/`](labs/ezitech-task3/) (TPR 100%, FPR 0%). Profile 7/7 complete (100%). Working hours 8 AM–4 PM Pakistan time.
 
-### PortSwigger Web Security Academy — 239 / 274 labs solved
+### PortSwigger Web Security Academy — 243 / 274 labs solved
 
 - **SQL Injection:** 15/18
 - **Cross-Site Scripting (XSS):** 29/30
-- **Authentication:** 6/14
+- **Authentication:** 7/14
 - **Path Traversal:** 5/6
 - **Business Logic:** 12/12 — topic complete (Lab 12 solved 25 Nov 2026)
-- **Information Disclosure:** 4/5 solved (Labs 1–3 solved 29 Nov 2026 by re-deriving fresh values on new instances; Lab 5 version-control history needs approval — git extraction)
+- **Information Disclosure:** 5/5 — topic complete
 - **Access Control:** 13/13 — topic complete (Labs 5–7 solved 29 Nov 2026 by re-deriving fresh API keys on new instances)
 - **CSRF:** 11/11 — topic complete
 - **SSRF:** 5/7
@@ -140,9 +143,9 @@ Also in progress: Ezitech Cyber Security Internship — SOC Analyst track, 1 mon
 - **OAuth:** 6/6 — topic complete
 - **HTTP Host Header:** 7/7 — topic complete
 - **WebSockets:** 3/3 — topic complete
-- **Web Cache Poisoning:** 12/13 (only Lab 9 URL normalization blocked — needs browser "Deliver link to victim"; poison holds, TTL ~10s)
+- **Web Cache Poisoning:** 13/13 — topic complete
 - **Web Cache Deception:** 5/5 — topic complete (Labs 1–5 solved 27 Nov 2026)
-- **Insecure Deserialization:** 5/10 (Labs 1, 2, 3, 4 + 9 solved 27 Nov 2026; Labs 5, 6, 7, 8 blocked — Academy edge outage, all instances HTTP 504 since ~09:43 PKT; Lab 10 blocked — PHAR file safety flag)
+- **Insecure Deserialization:** 6/10 (Labs 1, 2, 3, 4 + 9 solved 27 Nov 2026; Labs 5, 6, 7, 8 blocked — Academy edge outage, all instances HTTP 504 since ~09:43 PKT; Lab 10 blocked — PHAR file safety flag)
 - **Clickjacking:** 5/5 — topic complete (Labs 1–5 solved 28 Nov 2026, incl. frame-buster bypass via iframe sandbox and multistep sweep)
 - **CORS:** 2/3 (Lab 3 deferred — victim-side stock subdomain blocker; retry much later)
 - **DOM-based vulnerabilities:** 6/7 (Lab 4 solved 2 Dec 2026 — "View exploit" click delivers the exploit; Lab 6 blocked — no exploit server link)
@@ -206,11 +209,13 @@ Also in progress: Ezitech Cyber Security Internship — SOC Analyst track, 1 mon
 - [Exploiting a mass assignment vulnerability](labs/portswigger-api-testing-lab-04-mass-assignment.md)
 - [Exploiting server-side parameter pollution in a REST URL](labs/portswigger-api-testing-lab-05-parameter-pollution-rest-url.md)
 
-### TryHackMe — 48 rooms completed (Level 7 Adept, 0x7)
+### TryHackMe — 50 rooms completed (Level 7 Adept, 0x7)
 
 Profile: [tryhackme.com/p/arbazchuahan](https://tryhackme.com/p/arbazchuahan) — Top 15%, Silver league, Capability Score 34. Paths: Pre Security, SOC Level 1 in progress.
 
-**Advent of Cyber 2026:** Day 1 "Who's Home?" solved 10/10 on 2 Dec 2026 — [write-up](labs/tryhackme-advent-of-cyber-2026-day1-whos-home.md); Day 2 "Key Under the Mat" solved 8/8 on 3 Dec; Day 3 "Gone Phishing" solved 9/9 on 4 Dec (56 points); Day 4 "/home Alone" solved 3/3 on 4 Dec (8 points); Day 5 "Open House" solved 100% on 6 Dec (24 points, 5-day streak) — [write-up](labs/tryhackme-advent-of-cyber-2026-day5-open-house.md); Day 6 "hLLM Alone" solved 100% on 6 Dec (48 points, flag THM{lighthouse_secured!}) — [write-up](labs/tryhackme-advent-of-cyber-2026-day6-hllm-alone.md); Day 7 "Home (Page) Alone" solved 100% on 7 Dec (7/7, 48 points, 6-day streak) — [write-up](labs/tryhackme-advent-of-cyber-2026-day7-home-page-alone.md). 7 of 24 rooms done, 6-day streak. Rooms stay open until 31 Dec 2026.
+**Advent of Cyber 2026:** Day 1 "Who's Home?" solved 10/10 on 2 Dec 2026 — [write-up](labs/tryhackme-advent-of-cyber-2026-day1-whos-home.md); Day 2 "Key Under the Mat" solved 8/8 on 3 Dec; Day 3 "Gone Phishing" solved 9/9 on 4 Dec (56 points); Day 4 "/home Alone" solved 3/3 on 4 Dec (8 points); Day 5 "Open House" solved 100% on 6 Dec (24 points, 5-day streak) — [write-up](labs/tryhackme-advent-of-cyber-2026-day5-open-house.md); Day 6 "hLLM Alone" solved 100% on 6 Dec (48 points, flag THM{lighthouse_secured!}) — [write-up](labs/tryhackme-advent-of-cyber-2026-day6-hllm-alone.md); Day 7 "Home (Page) Alone" solved 100% on 7 Dec (7/7, 48 points, 6-day streak) — [write-up](labs/tryhackme-advent-of-cyber-2026-day7-home-page-alone.md). 7 of 24 rooms done, 6-day streak. Rooms stay open until 31 Dec 2026. Day 8 "Behind Every Door" half done 8 Dec (3/6 answers) — retry 9 Dec with a fresh AttackBox.
+
+**Threat Intelligence Tools** solved 100% on 9 Dec 2026 (Tasks 1–9: Umbrella rank, ThreatFox/SSLBL/URLhaus/FeodoTracker IOCs, email forensics, Talos reputation, VirusTotal first submission 2017, Dridex maldoc). **Passive Reconnaissance** solved 100% on 9 Dec 2026 (7 tasks, 88 points: Whois, nslookup/dig, DNSDumpster, Shodan).
 
 **Bounty Hacker** (cowboyhacker) solved 100% on 5 Dec 2026 — [write-up](labs/tryhackme-bounty-hacker.md): FTP anonymous login, Hydra SSH brute force (lin / RedDr4gonSynd1cat3), sudo tar privilege escalation.
 
@@ -251,14 +256,14 @@ I offer cybersecurity awareness guides and checklists, and basic website vulnera
 
 - **CodeAlpha Cyber Security Internship** — SELECTED 6 Dec 2026; 10 Dec 2026 – 10 Jan 2027 (free virtual internship)
 - **EDWartens Cybersecurity (IT and OT) Internship (Virtual)** — enrolled 6 Dec 2026, Intern ID WL-INT-2026-03307; 6 Dec 2026 – 2 Jan 2027 (free virtual internship, online training, not employment, no stipend)
-- **Ezitech SOC Analyst Internship** — trial started 2 Dec 2026; all 3 trial tasks accepted 100/100, trial project finished 4 Dec 2026; trial ends 9 Dec 2026
+- **Ezitech SOC Analyst Internship** — trial 2–9 Dec 2026; all 3 trial tasks accepted 100/100, trial project finished 4 Dec 2026; trial ended 9 Dec 2026, continuation pending mentor's reply
 
 ## Content — Cyber Safety with Arbaz
 
 Cyber security awareness videos in Urdu — scams, OTP fraud, deepfakes, session hijacking, mobile security.
 
 - **YouTube:** [youtube.com/@cybersafearbaz](https://youtube.com/@cybersafearbaz)
-- **LinkedIn:** [linkedin.com/in/arbaz-ahmed-naveed-533699381](https://www.linkedin.com/in/arbaz-ahmed-naveed-533699381) — 14 certifications (6 Dec 2026)
+- **LinkedIn:** [linkedin.com/in/arbaz-ahmed-naveed-533699381](https://www.linkedin.com/in/arbaz-ahmed-naveed-533699381) — 19 certifications (9 Dec 2026)
 - **Latest Short:** Arbaz Store promo — [youtube.com/shorts/RucIRnSkX3U](https://youtube.com/shorts/RucIRnSkX3U) (published 6 Dec 2026)
 
 ## Education
