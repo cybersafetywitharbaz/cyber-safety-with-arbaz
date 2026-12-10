@@ -229,7 +229,7 @@ See [`labs/hackthebox-academy-progress-2026-11-24.md`](labs/hackthebox-academy-p
 
 ### OverTheWire Bandit — 34 / 34 levels (Linux wargame)
 
-Free SSH wargame (overthewire.org) — Linux command line and file handling. Levels 0–33 solved — Bandit complete. Write-ups for levels 0–27 are in [`labs/`](https://github.com/cybersafetywitharbaz/cyber-safety-with-arbaz/tree/main/labs) (`overthewire-bandit-level-0.md` to `overthewire-bandit-level-27.md`); write-ups for levels 28–33 to follow.
+Free SSH wargame (overthewire.org) — Linux command line and file handling. Levels 0–33 solved — Bandit complete. Write-ups for levels 0–27 are in [`labs/`](https://github.com/cybersafetywitharbaz/cyber-safety-with-arbaz/tree/main/labs) (`overthewire-bandit-level-0.md` to `overthewire-bandit-level-27.md`); write-ups for levels 28–33 are also in `labs/` (`overthewire-bandit-level-28.md` to `overthewire-bandit-level-33.md`).
 
 ## Freelancing
 
