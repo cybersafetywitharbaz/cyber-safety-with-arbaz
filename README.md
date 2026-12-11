@@ -4,7 +4,7 @@
 
 I am a cyber security learner building practical, hands-on skills — and documenting every lab in public. My focus is the **VAPT / SOC Analyst / Blue Team** path: web application security, networking, Linux, and defensive security.
 
-> **Progress at a glance (9 Dec 2026):** PortSwigger Web Security Academy **243 / 274** labs solved · SOCSimulator **985 XP** (20 operations, LVL03 Gatekeeper, 15 XP to Watchman) · TryHackMe **55 rooms** completed (Level 45) · Advent of Cyber 2026 Days 1–7 complete (Day 7 "Home (Page) Alone" 100%, 7/7, 48 points, 6-day streak, 7 of 24 rooms) + Day 8 half done (3/6) + "Blue" and "Bounty Hacker" rooms solved 100% + Threat Intelligence Tools 100% + Passive Reconnaissance 100% · Hack The Box Academy **Level 14 (10 / 413 modules)** · OverTheWire Bandit **34 / 34** levels · Cisco NetAcad **14 courses completed** (latest: Digital Safety and Security Awareness, certificate + Credly badge claimed 7 Dec 2026) · EC-Council CodeRed **7 / 15 labs and 7 / 15 CTFs** · Cisco + IBM certified · Saylor CS260 + EC-Council CodeRed certificates earned · Ezitech SOC Analyst internship (trial 2–9 Dec, all 3 tasks accepted 100/100, trial ended 9 Dec, continuation pending mentor's reply) · CodeAlpha Cyber Security Internship selected (10 Dec 2026 – 10 Jan 2027), 3 tasks built and tested (Network Sniffer, Phishing Awareness Training, Secure Coding Review) · EDWartens Cybersecurity Internship (Intern ID WL-INT-2026-03307), Weeks 1–4 complete (97%) · LinkedIn **19 certifications** · Harvard CS50 Cybersecurity Final Project scored 0/10 (Heartbleed video too old) — replacement Bybit-hack video built + uploaded Unlisted 8 Dec, resubmission NOT confirmed yet · Jobs applied 6 Dec: Bykea + Rozee x3 · Fiverr **4 gigs live**.
+> **Progress at a glance (11 Dec 2026):** PortSwigger Web Security Academy **243 / 274** labs solved · SOCSimulator **985 XP** (20 operations, LVL03 Gatekeeper, 15 XP to Watchman) · TryHackMe **55 rooms** completed (Level 46, Top 8%, 1,590 points, 9-day streak) · Advent of Cyber 2026 Days 1–10 complete (10/24 rooms) · Metasploit: Introduction 100% · Hack The Box Academy **Level 15 (10 / 413 modules, 259/407 XP — Meow and Fawn solved)** · OverTheWire Bandit **34 / 34** levels · OverTheWire Natas levels **0–16** solved · Fortinet **NSE 1 Certified** (Dec 2026), NSE 2 enrolled · Cisco NetAcad **14 courses completed** · EC-Council CodeRed **7 / 15 labs and 7 / 15 CTFs** · Cisco + IBM + Fortinet certified · Saylor CS260 + EC-Council CodeRed certificates earned · Ezitech SOC Analyst internship (trial 2–9 Dec, all 3 tasks accepted 100/100, trial ended 9 Dec, continuation pending mentor's reply) · CodeAlpha Cyber Security Internship (10 Dec 2026 – 10 Jan 2027), 3 tasks built and pushed; submission form NOT submitted — both the WhatsApp form and the official email form demand a ₹149 certificate fee, no free route found · EDWartens Cybersecurity Internship (Intern ID WL-INT-2026-03307), Weeks 1–4 complete (97%) · LinkedIn **20 certifications** · Harvard CS50 Cybersecurity Final Project scored 0/10 (Heartbleed video too old) — replacement Bybit-hack video built + uploaded Unlisted 8 Dec, resubmission NOT confirmed yet · Jobs applied 6 Dec: Bykea + Rozee x3 · Fiverr **4 gigs live** · Markaz Arbaz Store **1,678 products** live.
 
 ## About
 
@@ -56,6 +56,7 @@ I am a cyber security learner building practical, hands-on skills — and docume
 - **Penetration Testing Certification** — Science of Apps, passed 25/25 (100%, "PASSED WITH DISTINCTION"), 7 Dec 2026, Credential ID SOA-PENE-L5RN-UJQL
 - **Cybersecurity and cyber attacks for CPA exam** — Mindluster, certificate claimed 8 Dec 2026, Certificate No. a16fe073
 - **Professional Ethical Hacking** — Alison, 84% (30 Jun 2026)
+- **NSE 1 Certified in Cybersecurity** — Fortinet, Dec 2026 (course 100%, exam passed 9 Dec 2026; credential ID pending Fortinet issue)
 - **Graphic Designing** — Danish Academy (Nov 2021 – Feb 2022)
 
 ## Labs & Write-ups
@@ -179,7 +180,7 @@ Also in progress: Ezitech Cyber Security Internship — SOC Analyst track, 1 mon
 - [DOM XSS via client-side prototype pollution](labs/portswigger-prototype-pollution-lab-02-dom-xss-client-side.md)
 - [DOM XSS via an alternative prototype pollution vector](labs/portswigger-prototype-pollution-lab-03-dom-xss-alternative-vector.md)
 - [Client-side prototype pollution via flawed sanitization](labs/portswigger-prototype-pollution-lab-04-flawed-sanitization.md)
-- [Client-side prototype pollution in third-party libraries](labs/portswigger-prototype-pollution-lab-05-third-party-libraries.md) (Lab 5 DEFERRED — victim visits only once per exploit server)
+- [Client-side prototype pollution in third-party libraries](labs/portswigger-prototype-pollution-lab-05-third-party-libraries.md) (Lab 5 solved 29 Nov 2026)
 - [Privilege escalation via server-side prototype pollution](labs/portswigger-prototype-pollution-lab-06-privilege-escalation.md)
 - [Detecting server-side prototype pollution without polluted property reflection](labs/portswigger-prototype-pollution-lab-07-detecting-without-reflection.md)
 - [Bypassing flawed input filters for server-side prototype pollution](labs/portswigger-prototype-pollution-lab-08-bypassing-flawed-filters.md)
@@ -198,7 +199,7 @@ Also in progress: Ezitech Cyber Security Internship — SOC Analyst track, 1 mon
 
 - [Detecting NoSQL injection](labs/portswigger-nosql-lab-01-detecting-nosql-injection.md)
 - [Exploiting NoSQL operator injection to bypass authentication](labs/portswigger-nosql-lab-02-bypass-authentication.md)
-- [Exploiting NoSQL injection to extract data](labs/portswigger-nosql-lab-03-extract-data.md) (not solved — instance `$where` evaluation flaky; diagnosis + retry plan in the write-up)
+- [Exploiting NoSQL injection to extract data](labs/portswigger-nosql-lab-03-extract-data.md) (solved 29 Nov 2026)
 - [Exploiting NoSQL operator injection to extract unknown fields](labs/portswigger-nosql-lab-04-extract-unknown-fields.md)
 
 #### Latest write-ups — API Testing (28 Nov 2026)
@@ -209,11 +210,13 @@ Also in progress: Ezitech Cyber Security Internship — SOC Analyst track, 1 mon
 - [Exploiting a mass assignment vulnerability](labs/portswigger-api-testing-lab-04-mass-assignment.md)
 - [Exploiting server-side parameter pollution in a REST URL](labs/portswigger-api-testing-lab-05-parameter-pollution-rest-url.md)
 
-### TryHackMe — 55 rooms completed (Level 45)
+### TryHackMe — 55 rooms completed (Level 46, Top 8%, 1,590 points)
 
-Profile: [tryhackme.com/p/arbazchuahan](https://tryhackme.com/p/arbazchuahan) — Top 15%, Silver league, Capability Score 34. Paths: Pre Security, SOC Level 1 in progress.
+Profile: [tryhackme.com/p/arbazchuahan](https://tryhackme.com/p/arbazchuahan) — Top 8%, Gold League 2nd, Capability Score 46, 9-day streak. Paths: Pre Security, SOC Level 1 in progress.
 
-**Advent of Cyber 2026:** Day 1 "Who's Home?" solved 10/10 on 2 Dec 2026 — [write-up](labs/tryhackme-advent-of-cyber-2026-day1-whos-home.md); Day 2 "Key Under the Mat" solved 8/8 on 3 Dec; Day 3 "Gone Phishing" solved 9/9 on 4 Dec (56 points); Day 4 "/home Alone" solved 3/3 on 4 Dec (8 points); Day 5 "Open House" solved 100% on 6 Dec (24 points, 5-day streak) — [write-up](labs/tryhackme-advent-of-cyber-2026-day5-open-house.md); Day 6 "hLLM Alone" solved 100% on 6 Dec (48 points, flag THM{lighthouse_secured!}) — [write-up](labs/tryhackme-advent-of-cyber-2026-day6-hllm-alone.md); Day 7 "Home (Page) Alone" solved 100% on 7 Dec (7/7, 48 points, 6-day streak) — [write-up](labs/tryhackme-advent-of-cyber-2026-day7-home-page-alone.md). 7 of 24 rooms done, 6-day streak. Rooms stay open until 31 Dec 2026. Day 8 "Behind Every Door" half done 8 Dec (3/6 answers) — retry 9 Dec with a fresh AttackBox.
+**Advent of Cyber 2026:** Day 1 "Who's Home?" solved 10/10 on 2 Dec 2026 — [write-up](labs/tryhackme-advent-of-cyber-2026-day1-whos-home.md); Day 2 "Key Under the Mat" solved 8/8 on 3 Dec; Day 3 "Gone Phishing" solved 9/9 on 4 Dec (56 points); Day 4 "/home Alone" solved 3/3 on 4 Dec (8 points); Day 5 "Open House" solved 100% on 6 Dec (24 points, 5-day streak) — [write-up](labs/tryhackme-advent-of-cyber-2026-day5-open-house.md); Day 6 "hLLM Alone" solved 100% on 6 Dec (48 points, flag THM{lighthouse_secured!}) — [write-up](labs/tryhackme-advent-of-cyber-2026-day6-hllm-alone.md); Day 7 "Home (Page) Alone" solved 100% on 7 Dec (7/7, 48 points, 6-day streak) — [write-up](labs/tryhackme-advent-of-cyber-2026-day7-home-page-alone.md). Days 8, 9 and 10 solved 100% on 10 Dec 2026 — Day 8 "Behind Every Door" (100%), Day 9 "Next Door Neighbour" (100%, 16 points), Day 10 "Let Myself In" (100%, 32 points). 10 of 24 rooms done, 9-day streak. Rooms stay open until 31 Dec 2026.
+
+**Metasploit: Introduction** solved 100% on 10 Dec 2026. **RootMe** 90% (9/10) — root.txt still pending, retry scheduled.
 
 **Threat Intelligence Tools** solved 100% on 9 Dec 2026 (Tasks 1–9: Umbrella rank, ThreatFox/SSLBL/URLhaus/FeodoTracker IOCs, email forensics, Talos reputation, VirusTotal first submission 2017, Dridex maldoc). **Passive Reconnaissance** solved 100% on 9 Dec 2026 (7 tasks, 88 points: Whois, nslookup/dig, DNSDumpster, Shodan).
 
@@ -221,9 +224,9 @@ Profile: [tryhackme.com/p/arbazchuahan](https://tryhackme.com/p/arbazchuahan) �
 
 See [`labs/tryhackme-progress-2026-11-24.md`](labs/tryhackme-progress-2026-11-24.md) for the room list.
 
-### Hack The Box Academy — 10 / 413 modules (Level 14)
+### Hack The Box Academy — 10 / 413 modules (Beginner Level 15, 259/407 XP)
 
-Profile: [@cybersafetywitharbaz](https://profile.hackthebox.com/profile/019d69b3-3719-727d-ab6e-fb4ea34e5a95) — Beginner Grade 3/3, 125 cubes. Completed: Learning Process, Introduction to Academy, Linux Fundamentals, Introduction to Web Applications, Web Requests, Web Fuzzing, Bug Bounty Hunting Process, Brief Intro to Hardware Attacks, JavaScript Deobfuscation (100%, 28 Nov 2026).
+Profile: [@cybersafetywitharbaz](https://profile.hackthebox.com/profile/019d69b3-3719-727d-ab6e-fb4ea34e5a95) — Beginner Level 15, 259/407 XP. Starting Point machines Meow and Fawn solved 9 Dec 2026 (150 XP each). Completed: Learning Process, Introduction to Academy, Linux Fundamentals, Introduction to Web Applications, Web Requests, Web Fuzzing, Bug Bounty Hunting Process, Brief Intro to Hardware Attacks, JavaScript Deobfuscation (100%, 28 Nov 2026).
 
 See [`labs/hackthebox-academy-progress-2026-11-24.md`](labs/hackthebox-academy-progress-2026-11-24.md) for full progress.
 
@@ -231,14 +234,18 @@ See [`labs/hackthebox-academy-progress-2026-11-24.md`](labs/hackthebox-academy-p
 
 Free SSH wargame (overthewire.org) — Linux command line and file handling. Levels 0–33 solved — Bandit complete. Write-ups for levels 0–27 are in [`labs/`](https://github.com/cybersafetywitharbaz/cyber-safety-with-arbaz/tree/main/labs) (`overthewire-bandit-level-0.md` to `overthewire-bandit-level-27.md`); write-ups for levels 28–33 are also in `labs/` (`overthewire-bandit-level-28.md` to `overthewire-bandit-level-33.md`).
 
+### OverTheWire Natas — levels 0–16 solved
+
+Web security wargame (overthewire.org) — levels 0–16 solved and verified 9 Dec 2026; write-ups pushed to `labs/` 10 Dec 2026. Level 17 (time-based blind SQLi) is blocked — approach pending Arbaz's decision.
+
 ## Freelancing
 
 - **Upwork — Project Catalog service (live):** [I will create a cybersecurity awareness guide and checklist — $10](https://www.upwork.com/services/product/writing-translation-i-will-create-a-cybersecurity-awareness-guide-and-checklist-2125590205713245071)
-- **Upwork profile:** [upwork.com/freelancers/~0178b512a0dd671156](https://www.upwork.com/freelancers/~0178b512a0dd671156) — About updated 6 Dec 2026 (TryHackMe 54 rooms, Saylor CS260, Cisco Cyber Threat Management, EC-Council CodeRed)
+- **Upwork profile:** [upwork.com/freelancers/~0178b512a0dd671156](https://www.upwork.com/freelancers/~0178b512a0dd671156) — About updated 6 Dec 2026 (TryHackMe 55 rooms, Saylor CS260, Cisco Cyber Threat Management, EC-Council CodeRed)
 - **Fiverr portfolio:** [fiverr.com/users/saqigraphicdesg/portfolio](https://www.fiverr.com/users/saqigraphicdesg/portfolio) — 4 gigs live (0 orders yet): cybersecurity awareness guide, WordPress Elementor websites, WordPress business site, social media design ([newest gig](http://www.fiverr.com/s/43b78rl))
 - **Freelancer.com:** [freelancer.com/u/cyberwitharbaz](https://www.freelancer.com/u/cyberwitharbaz)
 - **PeoplePerHour:** profile live (free plan)
-- **Markaz Arbaz Store:** VIP online store with 1,226 products at new prices (re-published 9 Dec 2026; min profit Rs 760/sale) — [Arbaz Store](https://muse.ai/s/arbaz-store-sxw6xjxafxqrkmxw/b1dpfjG4tzpsziJG61s3GZsd4OVba4_NErVuEhaA8Vg)
+- **Markaz Arbaz Store:** VIP online store with 1,678 products at new prices (expanded 9 Dec 2026; min profit Rs 760/sale) — [Arbaz Store](https://muse.ai/s/arbaz-store-sxw6xjxafxqrkmxw/b1dpfjG4tzpsziJG61s3GZsd4OVba4_NErVuEhaA8Vg)
 
 I offer cybersecurity awareness guides and checklists, and basic website vulnerability checks **in authorised test environments only**.
 
@@ -263,8 +270,7 @@ I offer cybersecurity awareness guides and checklists, and basic website vulnera
 Cyber security awareness videos in Urdu — scams, OTP fraud, deepfakes, session hijacking, mobile security.
 
 - **YouTube:** [youtube.com/@cybersafearbaz](https://youtube.com/@cybersafearbaz)
-- **LinkedIn:** [linkedin.com/in/arbaz-ahmed-naveed-533699381](https://www.linkedin.com/in/arbaz-ahmed-naveed-533699381) — 19 certifications (9 Dec 2026)
-- **Latest Short:** Arbaz Store promo — [youtube.com/shorts/RucIRnSkX3U](https://youtube.com/shorts/RucIRnSkX3U) (published 6 Dec 2026)
+- **LinkedIn:** [linkedin.com/in/arbaz-ahmed-naveed-533699381](https://www.linkedin.com/in/arbaz-ahmed-naveed-533699381) — 20 certifications (10 Dec 2026)
 
 ## Education
 
