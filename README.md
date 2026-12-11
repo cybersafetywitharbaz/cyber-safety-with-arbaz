@@ -4,7 +4,7 @@
 
 I am a cybersecurity professional with 21 certifications and practical, hands-on skills — and I document every lab in public. My focus is the **VAPT / SOC Analyst / Blue Team** path: web application security, networking, Linux, and defensive security.
 
-> **Progress at a glance (11 Dec 2026):** PortSwigger Web Security Academy **243 / 274** labs solved · SOCSimulator **985 XP** (20 operations, LVL03 Gatekeeper, 15 XP to Watchman) · TryHackMe **55 rooms** completed (Level 46, Top 8%, 1,590 points, 9-day streak) · Advent of Cyber 2026 Days 1–10 complete (10/24 rooms) · Metasploit: Introduction 100% · Hack The Box Academy **Level 15 (10 / 413 modules, 259/407 XP — Meow and Fawn solved)** · OverTheWire Bandit **34 / 34** levels · OverTheWire Natas levels **0–16** solved · Fortinet **NSE 1 Certified** (Dec 2026), **NSE 2 Certified** (11 Dec 2026, final exam 20/20, 100%) · Cisco NetAcad **14 courses completed** · EC-Council CodeRed **7 / 15 labs and 7 / 15 CTFs** · Cisco + IBM + Fortinet certified · Saylor CS260 + EC-Council CodeRed certificates earned · Ezitech SOC Analyst internship (trial 2–9 Dec, all 3 tasks accepted 100/100, trial ended 9 Dec, continuation pending mentor's reply) · CodeAlpha Cyber Security Internship (10 Dec 2026 – 10 Jan 2027), 3 tasks built and pushed; submission form NOT submitted — both the WhatsApp form and the official email form demand a ₹149 certificate fee, no free route found · EDWartens Cybersecurity Internship (Intern ID WL-INT-2026-03307), Weeks 1–4 complete (97%) · LinkedIn **21 certifications** · Harvard CS50 Cybersecurity Final Project scored 0/10 (Heartbleed video too old) — replacement Bybit-hack video built + uploaded Unlisted 8 Dec, resubmission NOT confirmed yet · Jobs applied 6 Dec: Bykea + Rozee x3 · Fiverr **3 gigs live** (awareness gig denied by Fiverr 11 Dec, removal requested) · Markaz Arbaz Store **1,678 products** live.
+> **Progress at a glance (11 Dec 2026):** PortSwigger Web Security Academy **245 / 279** labs solved · SOCSimulator **985 XP** (20 operations, LVL03 Gatekeeper, 15 XP to Watchman) · TryHackMe **55 rooms** completed (Level 46, Top 8%, 1,590 points, 9-day streak) · Advent of Cyber 2026 Days 1–10 complete (10/24 rooms) · Metasploit: Introduction 100% · Hack The Box Academy **Level 15 (10 / 413 modules, 259/407 XP — Meow and Fawn solved)** · OverTheWire Bandit **34 / 34** levels · OverTheWire Natas levels **0–16** solved · Fortinet **NSE 1 Certified** (Dec 2026), **NSE 2 Certified** (11 Dec 2026, final exam 20/20, 100%) · Cisco NetAcad **14 courses completed** · EC-Council CodeRed **7 / 15 labs and 7 / 15 CTFs** · Cisco + IBM + Fortinet certified · Saylor CS260 + EC-Council CodeRed certificates earned · Ezitech SOC Analyst internship (trial 2–9 Dec, all 3 tasks accepted 100/100, trial ended 9 Dec, continuation pending mentor's reply) · CodeAlpha Cyber Security Internship (10 Dec 2026 – 10 Jan 2027), 3 tasks built and pushed; submission form NOT submitted — both the WhatsApp form and the official email form demand a ₹149 certificate fee, no free route found · EDWartens Cybersecurity Internship (Intern ID WL-INT-2026-03307), Weeks 1–4 complete (97%) · LinkedIn **21 certifications** · Harvard CS50 Cybersecurity Final Project scored 0/10 (Heartbleed video too old) — replacement Bybit-hack video built + uploaded Unlisted 8 Dec, resubmission NOT confirmed yet · Jobs applied 6 Dec: Bykea + Rozee x3 · Fiverr **3 gigs live** (awareness gig denied by Fiverr 11 Dec, removal requested) · Markaz Arbaz Store **1,678 products** live.
 
 ## About
 
@@ -103,7 +103,7 @@ Write-up count = files present in [`labs/`](https://github.com/cybersafetywithar
 | Web LLM Attacks | 8/8 — topic complete |
 | MCP Server Vulnerabilities | 6/6 — topic complete |
 
-**Total: 243 / 274 labs solved.** Full running log: [`labs/portswigger-labs-progress.md`](labs/portswigger-labs-progress.md).
+**Total: 245 / 279 labs solved.** Full running log: [`labs/portswigger-labs-progress.md`](labs/portswigger-labs-progress.md).
 
 ### SOCSimulator — 20 operations solved (985 XP total)
 
@@ -127,7 +127,7 @@ More free operations solved 8 Dec 2026 (+125 XP): "The Assistant That Said Paste
 
 Also in progress: Ezitech Cyber Security Internship — SOC Analyst track, 1 month (trial started 2 Dec 2026, Intern ID ETI-40704, trial until 9 Dec). Task 1 "Generate and Analyze Sample API Logs" (Falcons Sports Club API, due 4 Dec) — ACCEPTED 3 Dec with 100/100; scripts in [`labs/ezitech-task1/`](labs/ezitech-task1/) (500 log entries, 3 attacker IPs flagged). Task 2 "Create Sigma Rule for API Abuse Detection" (due 5 Dec) — ACCEPTED 4 Dec with 100/100; rule + validation in [`labs/ezitech-task2/`](labs/ezitech-task2/). Task 3 "Build Triage Report and False Positive Analysis" (due 6 Dec) — ACCEPTED 6 Dec with 100/100; trial project finished 4 Dec (Ezitech email) — all tasks complete; notebook + report in [`labs/ezitech-task3/`](labs/ezitech-task3/) (TPR 100%, FPR 0%). Profile 7/7 complete (100%). Working hours 8 AM–4 PM Pakistan time.
 
-### PortSwigger Web Security Academy — 243 / 274 labs solved
+### PortSwigger Web Security Academy — 245 / 279 labs solved
 
 - **SQL Injection:** 15/18
 - **Cross-Site Scripting (XSS):** 29/30
