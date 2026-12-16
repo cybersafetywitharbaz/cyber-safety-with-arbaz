@@ -4,7 +4,7 @@
 
 I am a cybersecurity professional with 23 certifications and practical, hands-on skills — and I document every lab in public. My focus is the **VAPT / SOC Analyst / Blue Team** path: web application security, networking, Linux, and defensive security.
 
-> **Progress at a glance (15 Dec 2026):** 23 certifications · PortSwigger **259/279** labs (92%) · TryHackMe **Level 47, Top 8%**, Advent of Cyber Days **1–15/24** complete, 14-day streak, Pyramid Of Pain / Report Writing for SOC L2 / Security Analyst Intro / SOC L1 Alert Reporting / RootMe / Intro to Logs all **100%** · Hack The Box Beginner **Level 15**, Meow + Fawn solved, Dancing 88% · SOCSimulator **985 XP**, 20 operations · OverTheWire Bandit **34/34**, Natas **0–16** · Fortinet **NSE 1 & NSE 2 Certified** · Cisco Networking Devices Modules **5–10 quizzes 100%**, Introduction to IoT final **97%** · DigiSkills Batch 05 Quiz 1 **10/10** in both courses · TechBiz Academy SOC + Ethical Hacking Week 1 Task 1 **submitted 15 Dec**, awaiting grading · Zynvex Cybersecurity Analyst Intern application **submitted 15 Dec** · EDWartens Weeks 1–4 complete (97%) · Ezitech SOC trial 3 tasks **100/100** · Markaz Arbaz Store **1,678 products**.
+> **Progress at a glance (16 Dec 2026):** 23 certifications · PortSwigger **264/279** labs (94%) · TryHackMe **Level 47, Top 8%**, Advent of Cyber Days **1–15/24** complete, 14-day streak, Pyramid Of Pain / Report Writing for SOC L2 / Security Analyst Intro / SOC L1 Alert Reporting / RootMe / Intro to Logs all **100%** · Hackviser **13 Web Application Security labs completed** · Hack The Box **Level 15**, Meow + Fawn solved, Dancing 88% · SOCSimulator **985 XP**, 20 operations · OverTheWire Bandit **34/34**, Natas **0–16** · Fortinet **NSE 1 & NSE 2 Certified** · Cisco Networking Devices Modules **5–10 quizzes 100%**, Introduction to IoT final **97%** · DigiSkills Batch 05 Quiz 1 **10/10** in both courses · TechBiz Academy SOC + Ethical Hacking Week 1 Task 1 **submitted 15 Dec**, awaiting grading · Zynvex Cybersecurity Analyst Intern application **submitted 15 Dec** · EDWartens Weeks 1–4 complete (97%) · Ezitech SOC trial 3 tasks **100/100** · Markaz Arbaz Store **1,678 products**.
 
 ## About
 
@@ -103,7 +103,7 @@ Write-up count = files present in [`labs/`](https://github.com/cybersafetywithar
 | Web LLM Attacks | 8/8 — topic complete |
 | MCP Server Vulnerabilities | 6/6 — topic complete |
 
-**Total: 259 / 279 labs solved.** Full running log: [`labs/portswigger-labs-progress.md`](labs/portswigger-labs-progress.md).
+**Total: 264 / 279 labs solved (94%).** Full running log: [`labs/portswigger-labs-progress.md`](labs/portswigger-labs-progress.md).
 
 ### SOCSimulator — 20 operations solved (985 XP total)
 
@@ -127,7 +127,7 @@ More free operations solved 8 Dec 2026 (+125 XP): "The Assistant That Said Paste
 
 Also in progress: Ezitech Cyber Security Internship — SOC Analyst track, 1 month (trial started 2 Dec 2026, Intern ID ETI-40704, trial until 9 Dec). Task 1 "Generate and Analyze Sample API Logs" (Falcons Sports Club API, due 4 Dec) — ACCEPTED 3 Dec with 100/100; scripts in [`labs/ezitech-task1/`](labs/ezitech-task1/) (500 log entries, 3 attacker IPs flagged). Task 2 "Create Sigma Rule for API Abuse Detection" (due 5 Dec) — ACCEPTED 4 Dec with 100/100; rule + validation in [`labs/ezitech-task2/`](labs/ezitech-task2/). Task 3 "Build Triage Report and False Positive Analysis" (due 6 Dec) — ACCEPTED 6 Dec with 100/100; trial project finished 4 Dec (Ezitech email) — all tasks complete; notebook + report in [`labs/ezitech-task3/`](labs/ezitech-task3/) (TPR 100%, FPR 0%). Profile 7/7 complete (100%). Working hours 8 AM–4 PM Pakistan time.
 
-### PortSwigger Web Security Academy — 259 / 279 labs solved
+### PortSwigger Web Security Academy — 264 / 279 labs solved (94%)
 
 - **SQL Injection:** 15/18
 - **Cross-Site Scripting (XSS):** 29/30
@@ -225,9 +225,9 @@ Profile: [tryhackme.com/p/arbazchuahan](https://tryhackme.com/p/arbazchuahan) �
 
 See [`labs/tryhackme-progress-2026-11-24.md`](labs/tryhackme-progress-2026-11-24.md) for the room list.
 
-### Hack The Box Academy — 10 / 413 modules (Beginner Level 15, 259/407 XP)
+### Hack The Box Academy — 10 / 413 modules (Level 15, 259/407 XP)
 
-Profile: [@cybersafetywitharbaz](https://profile.hackthebox.com/profile/019d69b3-3719-727d-ab6e-fb4ea34e5a95) — Beginner Level 15, 259/407 XP. Starting Point machines Meow and Fawn solved 9 Dec 2026 (150 XP each). Completed: Learning Process, Introduction to Academy, Linux Fundamentals, Introduction to Web Applications, Web Requests, Web Fuzzing, Bug Bounty Hunting Process, Brief Intro to Hardware Attacks, JavaScript Deobfuscation (100%, 28 Nov 2026).
+Profile: [@cybersafetywitharbaz](https://profile.hackthebox.com/profile/019d69b3-3719-727d-ab6e-fb4ea34e5a95) — Level 15, 259/407 XP. Starting Point machines Meow and Fawn solved 9 Dec 2026 (150 XP each). Completed: Learning Process, Introduction to Academy, Linux Fundamentals, Introduction to Web Applications, Web Requests, Web Fuzzing, Bug Bounty Hunting Process, Brief Intro to Hardware Attacks, JavaScript Deobfuscation (100%, 28 Nov 2026).
 
 See [`labs/hackthebox-academy-progress-2026-11-24.md`](labs/hackthebox-academy-progress-2026-11-24.md) for full progress.
 
