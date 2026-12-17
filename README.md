@@ -4,7 +4,7 @@
 
 I am a cybersecurity professional with 23 certifications and practical, hands-on skills — and I document every lab in public. My focus is the **VAPT / SOC Analyst / Blue Team** path: web application security, networking, Linux, and defensive security.
 
-> **Progress at a glance (16 Dec 2026):** 23 certifications · PortSwigger **264/279** labs (94%) · TryHackMe **Level 47, Top 8%**, Advent of Cyber Days **1–15/24** complete, 14-day streak, Pyramid Of Pain / Report Writing for SOC L2 / Security Analyst Intro / SOC L1 Alert Reporting / RootMe / Intro to Logs all **100%** · Hackviser **13 Web Application Security labs completed** · Hack The Box **Level 15**, Meow + Fawn solved, Dancing 88% · SOCSimulator **985 XP**, 20 operations · OverTheWire Bandit **34/34**, Natas **0–16** · Fortinet **NSE 1 & NSE 2 Certified** · Cisco Networking Devices Modules **5–10 quizzes 100%**, Introduction to IoT final **97%** · DigiSkills Batch 05 Quiz 1 **10/10** in both courses · TechBiz Academy SOC + Ethical Hacking Week 1 Task 1 **submitted 15 Dec**, awaiting grading · Zynvex Cybersecurity Analyst Intern application **submitted 15 Dec** · EDWartens Weeks 1–4 complete (97%) · Ezitech SOC trial 3 tasks **100/100** · Markaz Arbaz Store **1,678 products**.
+> **Progress at a glance (17 Dec 2026):** 23 certifications · PortSwigger **264/279** labs (94%) · TryHackMe **Level 50, Top 5%**, Advent of Cyber Days **1–16/24** complete, 16-day streak, Pyramid Of Pain / Report Writing for SOC L2 / Security Analyst Intro / SOC L1 Alert Reporting / RootMe / Intro to Logs all **100%** · Hackviser **20/40 Web Application Security labs completed** · Hack The Box **Level 15**, Meow + Fawn solved, Dancing 88% · SOCSimulator **985 XP**, 20 operations · OverTheWire Bandit **34/34**, Natas **0–16** · Fortinet **NSE 1 & NSE 2 Certified** · Cisco Networking Devices Modules **5–10 quizzes 100%**, Introduction to IoT final **97%** · DigiSkills Batch 05 Quiz 1 **10/10** in both courses · TechBiz Academy SOC + Ethical Hacking Week 1 Task 1 **submitted 15 Dec**, awaiting grading · Zynvex Cybersecurity Analyst Intern application **submitted 15 Dec** · EDWartens Weeks 1–4 complete (97%) · Ezitech SOC trial 3 tasks **100/100** · Markaz Arbaz Store **1,678 products**.
 
 ## About
 
@@ -211,11 +211,11 @@ Also in progress: Ezitech Cyber Security Internship — SOC Analyst track, 1 mon
 - [Exploiting a mass assignment vulnerability](labs/portswigger-api-testing-lab-04-mass-assignment.md)
 - [Exploiting server-side parameter pollution in a REST URL](labs/portswigger-api-testing-lab-05-parameter-pollution-rest-url.md)
 
-### TryHackMe — Level 47, Top 8% (updated 15 Dec 2026)
+### TryHackMe — Level 50, Top 5% (updated 15 Dec 2026)
 
-Profile: [tryhackme.com/p/arbazchuahan](https://tryhackme.com/p/arbazchuahan) — Level 47, Top 8%, Advent Platinum League, 14-day streak. Latest 100% rooms: Pyramid Of Pain, Report Writing for SOC L2, Security Analyst Intro, SOC L1 Alert Reporting, RootMe, Intro to Logs.
+Profile: [tryhackme.com/p/arbazchuahan](https://tryhackme.com/p/arbazchuahan) — Level 50, Top 5%, Advent Platinum League, 16-day streak. Latest 100% rooms: Pyramid Of Pain, Report Writing for SOC L2, Security Analyst Intro, SOC L1 Alert Reporting, RootMe, Intro to Logs.
 
-**Advent of Cyber 2026:** Days 1–15 complete (15/24), Day 15 "Who Turned Out the Lights?" 100% on 15 Dec 2026, write-ups in `labs/`. Rooms stay open until 31 Dec 2026.
+**Advent of Cyber 2026:** Days 1–16 complete (16/24), Day 15 "Who Turned Out the Lights?" 100% on 15 Dec 2026, write-ups in `labs/`. Rooms stay open until 31 Dec 2026.
 
 **Metasploit: Introduction** 100%. **RootMe** 100% on 14 Dec 2026.
 
