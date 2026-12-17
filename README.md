@@ -211,7 +211,7 @@ Also in progress: Ezitech Cyber Security Internship — SOC Analyst track, 1 mon
 - [Exploiting a mass assignment vulnerability](labs/portswigger-api-testing-lab-04-mass-assignment.md)
 - [Exploiting server-side parameter pollution in a REST URL](labs/portswigger-api-testing-lab-05-parameter-pollution-rest-url.md)
 
-### TryHackMe — Level 50, Top 5% (updated 15 Dec 2026)
+### TryHackMe — Level 50, Top 5% (updated 17 Dec 2026)
 
 Profile: [tryhackme.com/p/arbazchuahan](https://tryhackme.com/p/arbazchuahan) — Level 50, Top 5%, Advent Platinum League, 16-day streak. Latest 100% rooms: Pyramid Of Pain, Report Writing for SOC L2, Security Analyst Intro, SOC L1 Alert Reporting, RootMe, Intro to Logs.
 
