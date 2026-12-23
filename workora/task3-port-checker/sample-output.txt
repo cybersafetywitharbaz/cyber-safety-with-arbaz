@@ -1,0 +1,20 @@
+$ python3 port_status_checker.py --demo
+Demo mode: localhost only (127.0.0.1)
+--------------------------------------------------
+Temporary listener started on 127.0.0.1:36077
+127.0.0.1:36077  (unknown service) -> OPEN
+127.0.0.1:9      (unknown service) -> CLOSED
+127.0.0.1:22     (SSH         ) -> CLOSED
+127.0.0.1:80     (HTTP        ) -> CLOSED
+127.0.0.1:443    (HTTPS       ) -> CLOSED
+Temporary listener stopped.
+
+$ python3 port_status_checker.py --host 127.0.0.1 --port 9
+Checking host: 127.0.0.1
+Reminder: only test systems you own or have permission to test.
+--------------------------------------------------
+127.0.0.1:9      (unknown service) -> CLOSED
+
+$ python3 port_status_checker.py --host 127.0.0.1 --port 99999
+[!] Port must be between 1 and 65535.
+exit code: 1
