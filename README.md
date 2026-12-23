@@ -211,11 +211,11 @@ Also in progress: Ezitech Cyber Security Internship — SOC Analyst track, 1 mon
 - [Exploiting a mass assignment vulnerability](labs/portswigger-api-testing-lab-04-mass-assignment.md)
 - [Exploiting server-side parameter pollution in a REST URL](labs/portswigger-api-testing-lab-05-parameter-pollution-rest-url.md)
 
-### TryHackMe — Level 51, Top 5%, SOC Level 1 path 27% complete (updated 17 Dec 2026)
+### TryHackMe — Level 54, 127 rooms complete, Top 5%, SOC Level 1 path 31% complete (updated 23 Dec 2026)
 
-Profile: [tryhackme.com/p/arbazchuahan](https://tryhackme.com/p/arbazchuahan) — Level 51, Top 5%, Advent Platinum League, 16-day streak. Latest 100% rooms: Pyramid Of Pain, Report Writing for SOC L2, Security Analyst Intro, SOC L1 Alert Reporting, RootMe, Intro to Logs.
+Profile: [tryhackme.com/p/arbazchuahan](https://tryhackme.com/p/arbazchuahan) — Level 54, 127 rooms complete, 12,177 points, Top 5%, Advent Platinum League, 22-day streak. Latest 100% rooms: Pyramid Of Pain, Report Writing for SOC L2, Security Analyst Intro, SOC L1 Alert Reporting, RootMe, Intro to Logs.
 
-**Advent of Cyber 2026:** Days 1–16 complete (16/24), Day 15 "Who Turned Out the Lights?" 100% on 15 Dec 2026, write-ups in `labs/`. Rooms stay open until 31 Dec 2026.
+**Advent of Cyber 2026:** Days 1–23 complete (23/24), Day 15 "Who Turned Out the Lights?" 100% on 15 Dec 2026, write-ups in `labs/`. Rooms stay open until 31 Dec 2026.
 
 **Metasploit: Introduction** 100%. **RootMe** 100% on 14 Dec 2026.
 
