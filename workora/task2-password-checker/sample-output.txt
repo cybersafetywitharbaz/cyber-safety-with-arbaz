@@ -1,0 +1,130 @@
+Password Strength Checker
+Workora Cyber Security Internship - Task 2
+Author: Arbaz Ahmed Naveed, Cyber Security Intern at Workora
+
+Demo mode - sample passwords only, never use these for real:
+----------------------------------------------------
+Sample password : 123456
+Length          : 6 characters
+Entropy estimate: 19.9 bits
+Score           : 0/100  [--------------------]
+Strength        : Very Weak
+Checks:
+  [FAIL] At least 12 characters
+  [FAIL] At least 8 characters
+  [FAIL] Uppercase letter (A-Z)
+  [FAIL] Lowercase letter (a-z)
+  [PASS] Digit (0-9)
+  [FAIL] Symbol (!@#$...)
+  [FAIL] Not a common password
+  [PASS] No repeated characters (aaa)
+  [FAIL] No sequences (abcd / 1234)
+Suggestions:
+  - Use at least 12 characters - longer is stronger.
+  - Add an uppercase letter (A-Z).
+  - Add a lowercase letter (a-z).
+  - Add a symbol such as ! @ # $ %.
+  - This is a very common password - never use it.
+  - Avoid sequences like abcd, 1234 or qwerty.
+----------------------------------------------------
+----------------------------------------------------
+Sample password : password
+Length          : 8 characters
+Entropy estimate: 37.6 bits
+Score           : 0/100  [--------------------]
+Strength        : Very Weak
+Checks:
+  [FAIL] At least 12 characters
+  [PASS] At least 8 characters
+  [FAIL] Uppercase letter (A-Z)
+  [PASS] Lowercase letter (a-z)
+  [FAIL] Digit (0-9)
+  [FAIL] Symbol (!@#$...)
+  [FAIL] Not a common password
+  [PASS] No repeated characters (aaa)
+  [PASS] No sequences (abcd / 1234)
+Suggestions:
+  - Use at least 12 characters - longer is stronger.
+  - Add an uppercase letter (A-Z).
+  - Add a digit (0-9).
+  - Add a symbol such as ! @ # $ %.
+  - This is a very common password - never use it.
+----------------------------------------------------
+----------------------------------------------------
+Sample password : Cricket2026
+Length          : 11 characters
+Entropy estimate: 65.5 bits
+Score           : 73/100  [##############------]
+Strength        : Strong
+Checks:
+  [FAIL] At least 12 characters
+  [PASS] At least 8 characters
+  [PASS] Uppercase letter (A-Z)
+  [PASS] Lowercase letter (a-z)
+  [PASS] Digit (0-9)
+  [FAIL] Symbol (!@#$...)
+  [PASS] Not a common password
+  [PASS] No repeated characters (aaa)
+  [PASS] No sequences (abcd / 1234)
+Suggestions:
+  - Use at least 12 characters - longer is stronger.
+  - Add a symbol such as ! @ # $ %.
+----------------------------------------------------
+----------------------------------------------------
+Sample password : Karachi#2026
+Length          : 12 characters
+Entropy estimate: 78.8 bits
+Score           : 93/100  [##################--]
+Strength        : Very Strong
+Checks:
+  [PASS] At least 12 characters
+  [PASS] At least 8 characters
+  [PASS] Uppercase letter (A-Z)
+  [PASS] Lowercase letter (a-z)
+  [PASS] Digit (0-9)
+  [PASS] Symbol (!@#$...)
+  [PASS] Not a common password
+  [PASS] No repeated characters (aaa)
+  [PASS] No sequences (abcd / 1234)
+Suggestions:
+  - Good password. Keep it unique for every account and enable two-factor authentication (2FA).
+----------------------------------------------------
+----------------------------------------------------
+Sample password : Tr7!mQ9#vX2$pL8&
+Length          : 16 characters
+Entropy estimate: 105.1 bits
+Score           : 100/100  [####################]
+Strength        : Very Strong
+Checks:
+  [PASS] At least 12 characters
+  [PASS] At least 8 characters
+  [PASS] Uppercase letter (A-Z)
+  [PASS] Lowercase letter (a-z)
+  [PASS] Digit (0-9)
+  [PASS] Symbol (!@#$...)
+  [PASS] Not a common password
+  [PASS] No repeated characters (aaa)
+  [PASS] No sequences (abcd / 1234)
+Suggestions:
+  - Good password. Keep it unique for every account and enable two-factor authentication (2FA).
+----------------------------------------------------
+----------------------------------------------------
+Sample password : correct horse battery staple
+Length          : 28 characters
+Entropy estimate: 164.7 bits
+Score           : 80/100  [################----]
+Strength        : Strong
+Checks:
+  [PASS] At least 12 characters
+  [PASS] At least 8 characters
+  [FAIL] Uppercase letter (A-Z)
+  [PASS] Lowercase letter (a-z)
+  [FAIL] Digit (0-9)
+  [PASS] Symbol (!@#$...)
+  [PASS] Not a common password
+  [PASS] No repeated characters (aaa)
+  [PASS] No sequences (abcd / 1234)
+Suggestions:
+  - Add an uppercase letter (A-Z).
+  - Add a digit (0-9).
+----------------------------------------------------
