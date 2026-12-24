@@ -4,7 +4,7 @@
 
 I am a cybersecurity professional with 23 certifications and practical, hands-on skills — and I document every lab in public. My focus is the **VAPT / SOC Analyst / Blue Team** path: web application security, networking, Linux, and defensive security.
 
-> **Progress at a glance (23 Dec 2026):** 23 certifications · PortSwigger **264/279** labs (94%) · TryHackMe **Level 54, 127 rooms complete, Top 5%**, SOC Level 1 path **31% complete**, Advent of Cyber Days **1–23/24 (23/24)** complete, 22-day streak, 12,177 points, Pyramid Of Pain / Report Writing for SOC L2 / Security Analyst Intro / SOC L1 Alert Reporting / RootMe / Intro to Logs all **100%** · Hackviser **22/40 (free max) Web Application Security labs completed** · Cisco Security Operations and the Defense Analyst **92/100** · Hack The Box **Level 15**, Meow + Fawn solved, Dancing 88% · SOCSimulator **985 XP**, 20 operations · OverTheWire Bandit **34/34**, Natas **0–16** · Fortinet **NSE 1 & NSE 2 Certified** · Cisco Networking Devices Modules **5–10 quizzes 100%**, Introduction to IoT final **97%** · DigiSkills Batch 05 Quiz 1 **10/10** in both courses · TechBiz Academy SOC + Ethical Hacking Week 1 Task 1 **submitted 15 Dec**, awaiting grading · Zynvex Cybersecurity Analyst Intern application **submitted 15 Dec** · EDWartens Weeks 1–4 complete (97%) · Ezitech SOC trial 3 tasks **100/100** · Markaz Arbaz Store **1,678 products**.
+> **Progress at a glance (24 Dec 2026):** 23 certifications · PortSwigger **264/279** labs (94%) · TryHackMe **Level 54, 128 rooms complete, Top 5%**, SOC Level 1 path **31% complete**, Advent of Cyber Days **1–24/24 (24/24)** complete, 23-day streak, 12,207 points, Pyramid Of Pain / Report Writing for SOC L2 / Security Analyst Intro / SOC L1 Alert Reporting / RootMe / Intro to Logs all **100%** · Hackviser **22/40 (free max) Web Application Security labs completed** · Cisco Security Operations and the Defense Analyst **92/100** · Hack The Box **Level 15**, Meow + Fawn solved, Dancing 88% · SOCSimulator **985 XP**, 20 operations · OverTheWire Bandit **34/34**, Natas **0–16** · Fortinet **NSE 1 & NSE 2 Certified** · Cisco Networking Devices Modules **5–10 quizzes 100%**, Introduction to IoT final **97%** · DigiSkills Batch 05 Quiz 1 **10/10** in both courses · TechBiz Academy SOC + Ethical Hacking Week 1 Task 1 **submitted 15 Dec**, awaiting grading · Zynvex Cybersecurity Analyst Intern application **submitted 15 Dec** · EDWartens Weeks 1–4 complete (97%) · Ezitech SOC trial 3 tasks **100/100** · Markaz Arbaz Store **1,678 products**.
 
 ## About
 
@@ -211,11 +211,11 @@ Also in progress: Ezitech Cyber Security Internship — SOC Analyst track, 1 mon
 - [Exploiting a mass assignment vulnerability](labs/portswigger-api-testing-lab-04-mass-assignment.md)
 - [Exploiting server-side parameter pollution in a REST URL](labs/portswigger-api-testing-lab-05-parameter-pollution-rest-url.md)
 
-### TryHackMe — Level 54, 127 rooms complete, Top 5%, SOC Level 1 path 31% complete (updated 23 Dec 2026))
+### TryHackMe — Level 54, 128 rooms complete, Top 5%, SOC Level 1 path 31% complete (updated 24 Dec 2026))
 
-Profile: [tryhackme.com/p/arbazchuahan](https://tryhackme.com/p/arbazchuahan) — Level 54, 127 rooms complete, 12,177 points, Top 5%, Advent Platinum League, 22-day streak. Latest 100% rooms: Pyramid Of Pain, Report Writing for SOC L2, Security Analyst Intro, SOC L1 Alert Reporting, RootMe, Intro to Logs.
+Profile: [tryhackme.com/p/arbazchuahan](https://tryhackme.com/p/arbazchuahan) — Level 54, 128 rooms complete, 12,207 points, Top 5%, Advent Platinum League, 23-day streak. Latest 100% rooms: Pyramid Of Pain, Report Writing for SOC L2, Security Analyst Intro, SOC L1 Alert Reporting, RootMe, Intro to Logs.
 
-**Advent of Cyber 2026:** Days 1–23 complete (23/24), Day 15 "Who Turned Out the Lights?" 100% on 15 Dec 2026, write-ups in `labs/`. Rooms stay open until 31 Dec 2026.
+**Advent of Cyber 2026:** Days 1–24 complete (24/24), Day 24 "Merry Christmas, Ya Filthy Animal" complete on 24 Dec 2026, write-ups in `labs/`. Rooms stay open until 31 Dec 2026.
 
 **Metasploit: Introduction** 100%. **RootMe** 100% on 14 Dec 2026.
 
