@@ -4,7 +4,7 @@
 
 I am a cybersecurity professional with 23 certifications and practical, hands-on skills — and I document every lab in public. My focus is the **VAPT / SOC Analyst / Blue Team** path: web application security, networking, Linux, and defensive security.
 
-> **Progress at a glance (24 Dec 2026):** 23 certifications · PortSwigger **264/279** labs (94%) · TryHackMe **Level 54, 128 rooms complete, Top 5%**, SOC Level 1 path **31% complete**, Advent of Cyber Days **1–24/24 (24/24)** complete, 23-day streak, 12,207 points, Pyramid Of Pain / Report Writing for SOC L2 / Security Analyst Intro / SOC L1 Alert Reporting / RootMe / Intro to Logs all **100%** · Hackviser **22/40 (free max) Web Application Security labs completed** · Cisco Security Operations and the Defense Analyst **92/100** · Hack The Box **Level 15**, Meow + Fawn solved, Dancing 88% · SOCSimulator **985 XP**, 20 operations · OverTheWire Bandit **34/34**, Natas **0–16** · Fortinet **NSE 1 & NSE 2 Certified** · Cisco Networking Devices Modules **5–10 quizzes 100%**, Introduction to IoT final **97%** · DigiSkills Batch 05 Quiz 1 **10/10** in both courses · TechBiz Academy SOC + Ethical Hacking Week 1 Task 1 **submitted 15 Dec**, awaiting grading · Zynvex Cybersecurity Analyst Intern application **submitted 15 Dec** · EDWartens Weeks 1–4 complete (97%) · Ezitech SOC trial 3 tasks **100/100** · Markaz Arbaz Store **1,678 products**.
+> **Progress at a glance (25 Dec 2026):** 23 certifications · PortSwigger **264/279** labs (94%) · TryHackMe **Level 54, 128 rooms complete, Top 5%**, SOC Level 1 path **31% complete**, Advent of Cyber Days **1–24/24 (24/24)** complete, 23-day streak, 12,207 points, Pyramid Of Pain / Report Writing for SOC L2 / Security Analyst Intro / SOC L1 Alert Reporting / RootMe / Intro to Logs all **100%** · Hackviser **22/40 (free max) Web Application Security labs completed** · Cisco Security Operations and the Defense Analyst **92/100** · Hack The Box **Level 16** · SOCSimulator **1,310 XP, rank #25**, 27 operations, 9 badges, 91.5% accuracy · OverTheWire Bandit **34/34**, Natas **0–16** · Fortinet **NSE 1 & NSE 2 Certified** · Cisco Networking Devices Modules **5–10 quizzes 100%**, Introduction to IoT final **97%** · DigiSkills Batch 05 Quiz 1 **10/10** in both courses · TechBiz Academy SOC + Ethical Hacking **3/18 graded in each track** · Placement.pk Cloud Security & DevSecOps Intern, Week 1 Task 1/STRIDE **92/100 preliminary** · InternPulse **selected, starting 31 Jan 2027** · Workora Tasks 1-2 **approved 95/100 each** · EDWartens Weeks 1–4 complete (97%) · Ezitech SOC trial 3 tasks **100/100** · Arbaz Store **2,617 products, 14 categories**.
 
 ## About
 
@@ -18,7 +18,7 @@ I am a cybersecurity professional with 23 certifications and practical, hands-on
 - **Networking:** Networking Basics, TCP/IP, DNS, HTTP, web requests, fuzzing
 - **Operating Systems:** Linux fundamentals, Bash scripting, Windows fundamentals
 - **Tools & Practice:** Burp Suite (Community), TryHackMe, Hack The Box Academy, PortSwigger Web Security Academy, SOCSimulator, Cisco Packet Tracer concepts
-- **Other:** Graphic design (Adobe Photoshop, Illustrator), MS Office, data entry, technical writing, content writing
+- **SOC / Blue Team:** alert triage, log analysis basics, phishing investigation, incident reporting, Windows Event Viewer log review (Event IDs 4624/4625)
 
 ## Certifications & Courses — Cisco Networking Academy
 
@@ -105,7 +105,7 @@ Write-up count = files present in [`labs/`](https://github.com/cybersafetywithar
 
 **Total: 264 / 279 labs solved (94%).** Full running log: [`labs/portswigger-labs-progress.md`](labs/portswigger-labs-progress.md).
 
-### SOCSimulator — 20 operations solved (985 XP total)
+### SOCSimulator — 27 operations, 1,310 XP, rank #25 (updated 25 Dec 2026)
 
 Real-machine SOC investigation labs (free tier), each solved end to end with a full write-up:
 
@@ -121,7 +121,7 @@ Free operations solved (3 Dec 2026, +125 XP):
 - [Poster with a Poisoned QR](labs/socsimulator-poster-poisoned-qr.md) — Intermediate, 10/10 tasks, +50 XP: Google sign-in relay kit via email + poster QR — attacker-enrolled passkey survived the password reset
 - [Call This Number](labs/socsimulator-call-this-number.md) — Walkthrough, Easy, 6/6 tasks, +25 XP: debt-relief vishing — 9 mailboxes, 1412s call, earnings statement mailed out
 
-Total XP 985, LVL03 Gatekeeper (15 XP to LVL04 Watchman), leaderboard #41 overall, #1 this week.
+Updated 25 Dec 2026: 1,310 XP, Watchman Level 04, leaderboard #25, 27 operations, 9 badges, 91.5% accuracy, Christmas event 2/5 cases closed. Earlier write-ups below cover the first operations.
 
 More free operations solved 8 Dec 2026 (+125 XP): "The Assistant That Said Paste This: ClickFix Through a Fake AI Assistant" (10/10 tasks, +50 XP), "MSP360 and ScreenConnect: Phishing Installer to Dual-RMM Persistence" (6/6 tasks, +50 XP), "TerminalFix: Steganographic PNG Payload to a Python Reverse Tunnel" (4/4 tasks, +25 XP). Daily challenge "First Pass Tuesday" 2/2 done. The other 6 New operations are PRO-locked.
 
@@ -225,9 +225,9 @@ Profile: [tryhackme.com/p/arbazchuahan](https://tryhackme.com/p/arbazchuahan) �
 
 See [`labs/tryhackme-progress-2026-11-24.md`](labs/tryhackme-progress-2026-11-24.md) for the room list.
 
-### Hack The Box Academy — 10 / 413 modules (Level 15, 259/407 XP)
+### Hack The Box Academy — Level 16 (updated 25 Dec 2026)
 
-Profile: [@cybersafetywitharbaz](https://profile.hackthebox.com/profile/019d69b3-3719-727d-ab6e-fb4ea34e5a95) — Level 15, 259/407 XP. Starting Point machines Meow and Fawn solved 9 Dec 2026 (150 XP each). Completed: Learning Process, Introduction to Academy, Linux Fundamentals, Introduction to Web Applications, Web Requests, Web Fuzzing, Bug Bounty Hunting Process, Brief Intro to Hardware Attacks, JavaScript Deobfuscation (100%, 28 Nov 2026).
+Profile: [@cybersafetywitharbaz](https://profile.hackthebox.com/profile/019d69b3-3719-727d-ab6e-fb4ea34e5a95) — Level 16. Starting Point machines Meow and Fawn solved 9 Dec 2026 (150 XP each). Completed: Learning Process, Introduction to Academy, Linux Fundamentals, Introduction to Web Applications, Web Requests, Web Fuzzing, Bug Bounty Hunting Process, Brief Intro to Hardware Attacks, JavaScript Deobfuscation (100%, 28 Nov 2026).
 
 See [`labs/hackthebox-academy-progress-2026-11-24.md`](labs/hackthebox-academy-progress-2026-11-24.md) for full progress.
 
@@ -242,13 +242,13 @@ Web security wargame (overthewire.org) — levels 0–16 solved and verified 9 D
 ## Freelancing
 
 - **Upwork — Project Catalog service (live):** [I will create a cybersecurity awareness guide and checklist — $10](https://www.upwork.com/services/product/writing-translation-i-will-create-a-cybersecurity-awareness-guide-and-checklist-2125590205713245071)
-- **Upwork profile:** [upwork.com/freelancers/~0178b512a0dd671156](https://www.upwork.com/freelancers/~0178b512a0dd671156) — About updated 6 Dec 2026 (TryHackMe 55 rooms, Saylor CS260, Cisco Cyber Threat Management, EC-Council CodeRed)
-- **Fiverr portfolio:** [fiverr.com/users/saqigraphicdesg/portfolio](https://www.fiverr.com/users/saqigraphicdesg/portfolio) — 4 gigs live (0 orders yet): cybersecurity awareness guide, WordPress Elementor websites, WordPress business site, social media design ([newest gig](http://www.fiverr.com/s/43b78rl))
+- **Upwork profile:** [upwork.com/freelancers/~0178b512a0dd671156](https://www.upwork.com/freelancers/~0178b512a0dd671156) — profile update in progress to TryHackMe Level 54, 128 rooms, Advent 24/24, 12,207 points
+- **Fiverr:** [fiverr.com/saqigraphicdesg](https://www.fiverr.com/saqigraphicdesg) — display name CyberWithArbaz, 4 active gigs (0 orders/reviews yet), including [Website Vulnerability Assessment](https://www.fiverr.com/saqigraphicdesg/do-a-website-vulnerability-assessment-with-a-clear-security-report) and [Linux SSH/Firewall Audit](https://www.fiverr.com/saqigraphicdesg/audit-your-linux-server-ssh-and-firewall-security-settings)
 - **Freelancer.com:** [freelancer.com/u/cyberwitharbaz](https://www.freelancer.com/u/cyberwitharbaz)
 - **PeoplePerHour:** profile live (free plan)
-- **Markaz Arbaz Store:** VIP online store with 1,678 products at new prices (expanded 9 Dec 2026; min profit Rs 760/sale) — [Arbaz Store](https://muse.ai/s/arbaz-store-sxw6xjxafxqrkmxw/b1dpfjG4tzpsziJG61s3GZsd4OVba4_NErVuEhaA8Vg)
+- **Arbaz Store:** online store with 2,617 products in 14 categories, WhatsApp ordering — [Arbaz Store](https://muse.ai/s/arbaz-store-sxw6xjxafxqrkmxw/b1dpfjG4tzpsziJG61s3GZsd4OVba4_NErVuEhaA8Vg)
 
-I offer cybersecurity awareness guides and checklists, and basic website vulnerability checks **in authorised test environments only**.
+I offer authorized website vulnerability assessment with a clear security report, and Linux SSH/firewall security audit. Testing only with written authorization and agreed scope.
 
 ## Job applications — Dec 2026
 
@@ -262,6 +262,12 @@ I offer cybersecurity awareness guides and checklists, and basic website vulnera
 
 ## Internships
 
+- **Placement.pk Cloud Security & DevSecOps Intern** — Cohort 2027, 6 weeks remote free merit cohort; Week 1 Task 1 and STRIDE threat model 92/100 preliminary; capstone Web App Security & CI/CD Hardening Lab
+- **InternPulse Cybersecurity Internship** — SELECTED, 8 weeks remote/virtual, starting 31 Jan 2027 (Intern ID INTP44573); not started yet, no completion/certificate claim
+- **Workora Cyber Security Intern** — Dec 2026-Jan 2027; Tasks 1-2 approved 95/100 each, Task 3 under review
+- **Malak Ventures Cybersecurity SOC Intern** — 21 Dec 2026-18 Jan 2027, Blue Team
+- **TechBiz Academy** — SOC Analyst + Ethical Hacking tracks, 3/18 graded in each track
+
 - **CodeAlpha Cyber Security Internship** — SELECTED 6 Dec 2026; 10 Dec 2026 – 10 Jan 2027 (free virtual internship)
 - **EDWartens Cybersecurity (IT and OT) Internship (Virtual)** — enrolled 6 Dec 2026, Intern ID WL-INT-2026-03307; 6 Dec 2026 – 2 Jan 2027 (free virtual internship, online training, not employment, no stipend)
 - **Ezitech SOC Analyst Internship** — trial 2–9 Dec 2026; all 3 trial tasks accepted 100/100, trial project finished 4 Dec 2026; trial ended 9 Dec 2026, continuation pending mentor's reply
@@ -271,7 +277,7 @@ I offer cybersecurity awareness guides and checklists, and basic website vulnera
 Cyber security awareness videos in Urdu — scams, OTP fraud, deepfakes, session hijacking, mobile security.
 
 - **YouTube:** [youtube.com/@cybersafearbaz](https://youtube.com/@cybersafearbaz)
-- **LinkedIn:** [linkedin.com/in/arbaz-ahmed-naveed-533699381](https://www.linkedin.com/in/arbaz-ahmed-naveed-533699381) — 20 certifications (10 Dec 2026)
+- **LinkedIn:** [linkedin.com/in/arbaz-ahmed-naveed-533699381](https://www.linkedin.com/in/arbaz-ahmed-naveed-533699381) — 23 certifications recorded
 
 ## Education
 
